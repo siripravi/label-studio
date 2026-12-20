@@ -1,0 +1,27 @@
+[
+    {
+        "id": "el_1",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{custom_value}}",
+        "x": 2,
+        "y": 22.4,
+        "width": 0,
+        "height": 0,
+        "fontFamily": "tork_1792234983",
+        "fontSize": 1.5,
+        "fill": "#9174e2",
+        "side": "front"
+    },
+    {
+        "id": "el_1794233721110",
+        "type": "image",
+        "name": "Student Photo",
+        "url": "\/uploads\/default-placeholder.png",
+        "x": 10,
+        "y": 10,
+        "width": 30,
+        "height": 30,
+        "side": "front"
+    }
+]

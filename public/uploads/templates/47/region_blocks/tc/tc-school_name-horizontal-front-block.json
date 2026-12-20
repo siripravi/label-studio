@@ -1,0 +1,16 @@
+[
+    {
+        "id": "el_1",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{data.school_name}}",
+        "x": 2,
+        "y": 3.5,
+        "width": 54,
+        "height": 8,
+        "fontFamily": "tork_1792234983",
+        "fontSize": 1.5,
+        "fill": "#1d0b4c",
+        "side": "front"
+    }
+]

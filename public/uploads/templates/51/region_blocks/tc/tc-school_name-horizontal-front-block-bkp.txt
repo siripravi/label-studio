@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="85mm" height="8mm" viewBox="0 0 85 8" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f1633" />
+      <stop offset="100%" stop-color="#08193f" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="85" height="8" fill="transparent" rx="1.5" ry="1.5" />
+  <text x="3.2764182" y="5.6946607" font-family="vahika_1792235101" font-size="1.7mm" fill="#bb1b1b">{{custom_value}}</text>
+</svg>

@@ -1,0 +1,24 @@
+[
+    {
+        "id": 3,
+        "title": "Photo clip test with student info --1",
+        "type": "design_template",
+        "variant_name": null,
+        "default_layout_format": "horizontal",
+        "manifest_url": "/exports/templates/3/manifest.json",
+        "svg_url": "/exports/templates/3/template.svg",
+        "preview_url": "/exports/templates/3/preview.svg",
+        "updated_at": "2026-12-18T06:04:12+00:00"
+    },
+     {
+        "id": 1,
+        "title": "Student Book Labels",
+        "type": "design_template",
+        "variant_name": null,
+        "default_layout_format": "horizontal",
+        "manifest_url": "/exports/templates/1/manifest.json",
+        "svg_url": "/exports/templates/1/template.svg",
+        "preview_url": "/exports/templates/1/preview.svg",
+        "updated_at": "2026-12-18T06:04:12+00:00"
+    }
+]

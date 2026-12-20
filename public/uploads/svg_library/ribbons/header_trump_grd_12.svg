@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 500 120"
+   width="100%"
+   height="100%"
+   preserveAspectRatio="none"
+   version="1.1"
+   id="svg3"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs2">
+    <!-- Soft Drop Shadow for depth -->
+    <filter
+       id="wave-shadow"
+       x="0"
+       y="0"
+       width="1"
+       height="1">
+      <feDropShadow
+         dx="0"
+         dy="3"
+         stdDeviation="3"
+         flood-color="#000000"
+         flood-opacity="0.15" />
+    </filter>
+    <!-- Primary Gradient using Theme Placeholders -->
+    <linearGradient
+       id="primaryGradient"
+       x1="0"
+       y1="0"
+       x2="196.43552"
+       y2="0"
+       gradientTransform="scale(2.5453644,0.39287105)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-color="#ff7a18"
+         id="stop1" />
+      <stop
+         offset="1"
+         stop-color="#6a3cff"
+         id="stop2" />
+    </linearGradient>
+  </defs>
+  <!-- Background Accent Ribbon Layer -->
+  <path
+     d="M 0,0             L 500,0             L 500,75             C 400,105 280,60 160,85             C 100,98 40,95 0,80             Z"
+     fill="#TEMPLATE_ACCENT"
+     opacity="0.4"
+     id="path2" />
+  <!-- Foreground Primary Wave Layer with Shadow -->
+  <path
+     d="M 0,0 H 500 V 60 C 370,100 240,40 120,70 70,82 30,78 0,65 Z"
+     fill="url(#primaryGradient)"
+     filter="url(#wave-shadow)"
+     id="path3"
+     style="fill:url(#primaryGradient)"
+     transform="scale(1,0.92793237)" />
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" viewBox="0 0 25 10">
+  <!-- Geometry is strictly numeric; color can still be a token -->
+  <g transform="translate(1, 1) scale(0.08, 0.08)">
+    <path fill="{{icon_color}}" stroke="#b00017" stroke-width="2" stroke-linejoin="round" d="M 50,3 C 50,3 12,48 12,68 C 12,86 29,97 50,97 C 71,97 88,86 88,68 C 88,48 50,3 50,3 Z" />
+    <ellipse fill="#ffffff" fill-opacity="0.9" cx="50" cy="66" rx="24" ry="21" />
+  </g>
+
+  <!-- Position/size are numeric (in mm); text, font, and fill are tokenized -->
+  <text x="11" y="7" font-family="{{el_2_fontFamily}}" font-size="5" fill="{{text_color}}">{{custom_value}}</text>
+</svg>

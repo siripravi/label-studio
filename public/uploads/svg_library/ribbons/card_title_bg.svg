@@ -1,0 +1,5 @@
+<svg width="100%" height="100%" viewBox="0 0 {{width}} {{height}}" id="rirlsvg1" xmlns="http://www.w3.org/2000/svg">
+  <g id="layer1">
+    <rect style="opacity:0.976169;fill:{{globals.primary}};fill-opacity:0.892727;stroke:#b0a200;stroke-width:0;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:1;paint-order:stroke fill markers" id="rect1" width="{{width}}" height="{{height}}" x="0" y="0" />
+  </g>
+</svg>

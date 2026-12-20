@@ -1,0 +1,7 @@
+<svg width="{{width}}mm" height="{{height}}mm" viewBox="0 0 {{width}} {{height}}"
+    xmlns="http://www.w3.org/2000/svg">
+    <!-- Background Box -->
+    <rect x="0" y="0" width="{{width}}" height="{{height}}" fill="{{background_color}}" />
+    <!-- Text -->
+    <text x="6" y="4.5" font-family="vahika_1792235101" font-size="2.5mm" fill="{{text_color}}">{{data.email}}</text>
+</svg>

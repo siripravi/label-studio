@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="85mm" height="18mm" viewBox="0 0 85 18" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#240a23" />
+      <stop offset="100%" stop-color="#5a4f16" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="85" height="18" fill="url(#bgGrad)" rx="1.5" ry="1.5" />
+  <text x="12" y="4.5" font-family="tork_1792234983" font-size="1.8mm" fill="#ffffff">{{data.email}}</text>
+  <text x="12" y="10" font-family="tork_1792234983" font-size="1.5mm" fill="#e7ecf3">{{data.phone}}</text>
+  <text x="12" y="16" font-family="vahika_1792235101" font-size="1.8mm" fill="#ffffff">{{data.web}}</text>
+  <g transform="translate(4, 2.5) scale(0.003)">
+    <path fill="#E9F5EC" d="M50 300h900v600H50V300zm450 280L75 350h850L500 580zM75 800h850V410L500 660 75 410v390z"/>
+  </g>
+  <g transform="translate(4, 6.8) scale(0.003)">
+    <path fill="#E9F5EC" d="M850 750c-70 0-140-10-205-30-20-10-45 0-55 20l-90 220C340 850 150 660 80 470l220-90c20-10 30-35 20-55-20-65-30-135-30-205 0-30-25-55-55-55H100C70 70 45 95 45 125c0 510 415 925 925 925 30 0 55-25 55-55V805c0-30-25-55-55-55z"/>
+  </g>
+  <g transform="translate(4, 13) scale(0.003)">
+    <path fill="#E9F5EC" d="M500 50C251.5 50 50 251.5 50 500s201.5 450 450 450 450-201.5 450-450S748.5 50 500 50zm320 320H682.2c-17.5-62-42.5-119-73.5-168.2C736.2 242.2 805.2 298.2 820 370zM500 138c47.2 68 85.2 149.2 109.8 232H390.2C414.8 287.2 452.8 206 500 138zM180 370h137.8c17.5 62 42.5 119 73.5 168.2C263.8 657.8 194.8 601.8 180 370zM138 500c0-47.2 12-92.2 33-132h115.8c-4.8 43-7.8 87.8-7.8 132s3 89 7.8 132H171c-21-39.8-33-84.8-33-132zm39 130h137.8c17.5 62 42.5 119 73.5 168.2-126.8-36-202.8-101.8-211.3-168.2zm283 294c-47.2-68-85.2-149.2-109.8-232h219.6c-24.6 82.8-62.6 164-109.8 232zm142-294H587.8c-17.5-62-42.5-119-73.5-168.2 126.8 36 202.8 101.8 211.3 168.2z"/>
+  </g>
+</svg>

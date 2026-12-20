@@ -1,0 +1,55 @@
+[
+    {
+        "id": "el_1",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{data.email}}",
+        "x": 0,
+        "y": 4,
+        "width": 0,
+        "height": 0,
+        "fontFamily": "courier",
+        "fontSize": 1.7,
+        "fill": "#c78ec3",
+        "side": "back"
+    },
+    {
+        "id": "el_2",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{data.phone}}",
+        "x": 12,
+        "y": 10,
+        "width": 0,
+        "height": 0,
+        "fontFamily": "tork_1792234983",
+        "fontSize": 1.5,
+        "fill": "#e7ecf3",
+        "side": "back"
+    },
+    {
+        "id": "el_3",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{data.web}}",
+        "x": 12,
+        "y": 16,
+        "width": 0,
+        "height": 0,
+        "fontFamily": "vahika_1792235101",
+        "fontSize": 1.8,
+        "fill": "white",
+        "side": "back"
+    },
+    {
+        "id": "el_1794233214818",
+        "type": "image",
+        "name": "Student Photo",
+        "url": "\/uploads\/default-placeholder.png",
+        "x": 10,
+        "y": 10,
+        "width": 30,
+        "height": 30,
+        "side": "back"
+    }
+]

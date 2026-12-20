@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.5002498626708984 1.805059790611267 84.35655975341797 40.99361801147461"><defs xmlns="http://www.w3.org/2000/svg" id="defs1">
+    <linearGradient id="linearGradient36">
+      <stop style="stop-color:#000000;stop-opacity:1;" offset="0" id="stop37"/>
+      <stop style="stop-color:#000000;stop-opacity:0;" offset="1" id="stop38"/>
+    </linearGradient>
+    <pattern xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#Tiles" preserveAspectRatio="xMidYMid" id="pattern28" patternTransform="matrix(0.2,0,0,0.2,2.857876,-0.00822778)" x="0" y="0"/>
+    <pattern patternUnits="userSpaceOnUse" width="100" height="100" id="Tiles" preserveAspectRatio="xMidYMid" patternTransform="translate(0,0) scale(0.2,0.2)" style="fill:#a8fefb">
+      <g id="g9422">
+        <rect style="fill-opacity:1;stroke:none" width="100" height="100" x="0" y="0" id="rect2996"/>
+
+        <path id="rect7383" style="fill:#ffffff;fill-opacity:0.42487;stroke-width:0" d="M 60,40 50,50 V 0 H 60 Z M 50,50 v 10 40 H 60 V 60 h 40 V 50 H 60 Z m 0,0 -10,10 H 0 V 50 Z"/>
+
+        <path id="rect7385" style="fill:#000000;fill-opacity:0.300518;stroke-width:0" d="M 40,60 50,50 v 50 H 40 Z M 100,40 V 50 H 50 L 60,40 Z M 40,0 V 40 H 0 V 50 H 40 50 V 40 0 Z"/>
+
+      </g>
+
+    </pattern>
+    <pattern xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#TableCloth" preserveAspectRatio="xMidYMid" id="pattern8" patternTransform="matrix(1.6238613,0,0,1.51554,-49.731653,-22.356743)" x="0" y="0"/>
+    <pattern patternUnits="userSpaceOnUse" preserveAspectRatio="xMidYMid" width="50" height="50" id="TableCloth" style="fill:none">
+      <g id="g152475">
+        <rect style="fill:none;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" id="rect152346" width="50" height="50" x="0" y="0"/>
+
+        <path id="path152348" style="fill:#afecda;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none" d="m 0.5,25.5 v 22 l 2,2 h 22 v -19 l -5,-5 z"/>
+
+        <path id="path152350" style="fill:#a8cbfe;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none" d="m 30.5,25.5 -5,5 v 19 h 22 l 2,-2 v -22 z"/>
+
+        <path id="path152352" style="fill:#cbbbe9;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none" d="m 25.5,0.5 v 19 l 5,5 h 19 v -22 l -2,-2 z"/>
+
+        <path id="path152354" style="fill:#f0b6d3;fill-opacity:1;stroke:none;stroke-width:0.999995;stroke-dasharray:none" d="m 2.5,0.5 -2,2 v 22 h 19 l 5,-5 v -19 z"/>
+
+        <path id="path152356" style="fill:#ffe9a6;stroke-width:1" d="m 17.5,37.5 c 0,2.761423 -2.238577,5 -5,5 -2.7614235,0 -5,-2.238577 -5,-5 0,-2.761424 2.2385765,-5 5,-5 2.761423,0 5,2.238576 5,5 z m 2.5,0 C 20,33.345004 16.654996,30 12.5,30 h -12 v 15 h 12 c 4.154996,0 7.5,-3.345004 7.5,-7.5 z"/>
+
+        <path id="path152358" style="fill:#ea95bf;stroke-width:1" d="m 42.5,37.5 c 0,2.761423 -2.238577,5 -5,5 -2.761424,0 -5,-2.238577 -5,-5 0,-2.761424 2.238576,-5 5,-5 2.761423,0 5,2.238576 5,5 z M 37.5,30 C 33.345004,30 30,33.345004 30,37.5 v 12 h 15 v -12 C 45,33.345004 41.654996,30 37.5,30 Z"/>
+
+        <path id="path152360" style="fill:#81b4fe;stroke-width:1" d="m 12.5,7.5 c 2.77,0 5,2.23 5,5 0,2.77 -2.23,5 -5,5 -2.77,0 -5,-2.23 -5,-5 0,-2.77 2.23,-5 5,-5 z m 0,12.5 C 16.654996,20 20,16.654996 20,12.5 V 0.5 H 5 v 12 c 0,4.154996 3.345004,7.5 7.5,7.5 z"/>
+
+        <path id="path152362" style="fill:#8be3c9;stroke-width:1" d="m 42.5,12.5 c 0,2.761423 -2.238577,5 -5,5 -2.761424,0 -5,-2.238577 -5,-5 0,-2.7614235 2.238576,-5 5,-5 2.761423,0 5,2.2385765 5,5 z m -12.5,0 c 0,4.154996 3.345004,7.5 7.5,7.5 h 12 V 5 h -12 C 33.345004,5 30,8.345004 30,12.5 Z"/>
+
+        <path style="fill:#81b4fe;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 25.5,30.5 h 5 v -5 z" id="path152364"/>
+
+        <path style="fill:#67dab8;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 24.5,30.5 h -5 v -5 z" id="path152366"/>
+
+        <path style="fill:#ea95bf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 24.5,19.5 h -5 v 5 z" id="path152368"/>
+
+        <path style="fill:#b49ddf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 25.5,19.5 h 5 v 5 z" id="path152370"/>
+
+        <path style="fill:#81b4fe;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 49.5,47.5 h -2 v 2 z" id="path153287"/>
+
+        <path style="fill:#67dab8;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 0.5,47.5 h 2 v 2 z" id="path154015"/>
+
+        <path style="fill:#ea95bf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 0.5,2.5 h 2 v -2 z" id="path154155"/>
+
+        <path style="fill:#b49ddf;fill-opacity:1;stroke:none;stroke-width:1;stroke-dasharray:none" d="m 49.5,2.5 h -2 v -2 z" id="path154226"/>
+
+      </g>
+
+    </pattern>
+    <linearGradient xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#linearGradient36" id="linearGradient38" x1="2.7116556" y1="6.0904706" x2="87.44085" y2="6.0904706" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.98520085,0,0,1,1.2940506,0)"/>
+  </defs><rect xmlns="http://www.w3.org/2000/svg" style="opacity:0.976169;fill:#f9f9f9;fill-opacity:0.892727;stroke:url(#pattern8);stroke-width:2.51002;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;paint-order:stroke fill markers" id="rect4" width="84.35656" height="40.993618" x="3.5002499" y="1.8050598"/></svg>
+
+  
+
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 85.6 54" width="85.6mm" height="54mm">
+  <defs>
+    <linearGradient id="book_label_header_grad_{{unique_id}}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{{globals.primary}}" />
+      <stop offset="100%" stop-color="{{globals.secondary}}" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="0" y="0" width="85.6" height="54" rx="3.5" fill="none" />
+
+  
+  <path d="M 0 3.5 Q 0 0 3.5 0 L 82.1 0 Q 85.6 0 85.6 3.5 L 85.6 11.5 L 0 11.5 Z" fill="url(#book_label_header_grad_{{unique_id}})" />
+
+  
+  <rect x="0.4" y="0.4" width="84.8" height="53.2" rx="3.2" fill="none" stroke="{{globals.primary}}" stroke-width="0.8" />
+</svg>

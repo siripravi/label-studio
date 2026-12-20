@@ -1,0 +1,11 @@
+<svg width="54mm" height="13mm" viewBox="0 0 45mm 20mm" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Define a pattern that repeats your small PNG tile -->
+    <pattern id="PngTile" width="50" height="50" patternUnits="userSpaceOnUse">
+      
+    </pattern>
+  </defs>
+  
+  <!-- Rectangle filled seamlessly with the repeating tile -->
+  <rect width="45mm" height="20mm" fill="url(#PngTile)" />
+</svg>

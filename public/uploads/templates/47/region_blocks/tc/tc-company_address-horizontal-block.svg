@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="36mm" height="10mm" viewBox="0 0 36 10" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1942e6" />
+      <stop offset="100%" stop-color="#1455eb" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="36" height="10" fill="url(#bgGrad)" rx="1.5" ry="1.5" />
+  <text x="0" y="3.5" font-family="helvetica" font-size="1mm" fill="{{text_color}}">{{data.line1}}, {{data.line2}},</text>
+  <text x="0" y="7" font-family="helvetica" font-size="1mm" fill="#e9f8dd">{{data.city}}, {{data.state}} {{data.zip}}</text>
+</svg>

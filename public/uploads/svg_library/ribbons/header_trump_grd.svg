@@ -1,0 +1,18 @@
+<svg viewBox="0 0 500 100" width="100%" height="100%" preserveAspectRatio="none" id="trumpsvg3_{{unique_id}}" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="wave-shadow-{{unique_id}}" x="-5%" y="-5%" width="110%" height="125%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="{{globals.primary}}" flood-opacity="0.15" />
+    </filter>
+
+    <linearGradient id="primaryGradient-{{unique_id}}" x1="0%" y1="0%" x2="100%" y2="0%" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="{{stop_color_1}}" />
+      <stop offset="100%" stop-color="{{stop_color_2}}" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M 0,0 H 500 V 60 C 370,100 240,40 120,70 70,82 30,78 0,65 Z" fill="url(#primaryGradient-{{unique_id}})" filter="url(#wave-shadow-{{unique_id}})" transform="scale(1, 0.928)" />
+
+  <path d="M 0,0 L 500,0 L 500,75 C 400,105 280,60 160,85 C 100,98 40,95 0,80 Z" fill="{{globals.accent}}" opacity="0.4" />
+
+  </svg>

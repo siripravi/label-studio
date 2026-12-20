@@ -1,0 +1,25 @@
+[
+    {
+        "id": "el_1",
+        "type": "text",
+        "name": "School Name",
+        "visible": true,
+        "side": "front",
+        "text": "{{el_1_school_name}}",
+        "fontFamily": "{{el_1_fontFamily}}",
+        "fontSize": "{{el_1_fontSize}}",
+        "fill": "{{el_1_fill}}",
+        "x": "{{el_1_x}}",
+        "y": "{{el_1_y}}",
+        "width": "{{el_1_width}}",
+        "height": "{{el_1_height}}",
+        "el_1_text_default_value": "Model Public School",
+        "el_1_fontFamily_default_value": "yanonekaffeesatz_f86fb04ce836e227044a29aae85c257afc0220af",
+        "el_1_fontSize_default_value": 1.7,
+        "el_1_fill_default_value": "{{{{el_1_fill}}",
+        "el_1_x_default_value": 0,
+        "el_1_y_default_value": 1,
+        "el_1_width_default_value": 47,
+        "el_1_height_default_value": 10
+    }
+]

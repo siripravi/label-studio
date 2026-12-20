@@ -1,0 +1,13 @@
+<svg width="150mm" height="50mm" viewBox="0 0 150 50" xmlns="http://www.w3.org/2000/svg">
+    <!-- Background rectangle -->
+    <rect x="0" y="0" width="150" height="50" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    
+    <!-- SVG Text -->
+    <text x="10" y="25" font-family="helvetica" font-size="16" font-weight="bold" fill="#3b82f6">
+        Hello TCPDF SVG Text!
+    </text>
+    
+    <text x="10" y="40" font-family="dejavusans" font-size="10" fill="#64748b">
+        Subtext rendering in vector format
+    </text>
+</svg>

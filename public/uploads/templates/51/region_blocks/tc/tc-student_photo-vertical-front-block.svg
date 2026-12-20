@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="29mm" height="32mm" viewBox="0 0 29 32" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4f1633" />
+      <stop offset="100%" stop-color="#08193f" />
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="29" height="32" fill="url(#bgGrad)" rx="1.5" ry="1.5" />
+  <text x="2" y="22.4" font-family="tork_1792234983" font-size="1.5mm" fill="#9174e2">{{custom_value}}</text>
+  <image x="10" y="10" width="30" height="30" href="/uploads/default-placeholder.png" preserveAspectRatio="none" />
+</svg>

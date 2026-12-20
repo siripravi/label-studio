@@ -1,0 +1,17 @@
+[
+    {
+        "id": "el_1",
+        "type": "text",
+        "name": "Text Field",
+        "text": "{{el_1_text}}",
+        "x": 0,
+        "y": 0,
+        "width": 57,
+        "height": 10,
+        "fontFamily": "{{el_1_fontFamily}}",
+        "fontSize": 2,
+        "fill": "{{el_1_fill}}",
+        "side": "front",
+        "font_family": "ysgarth_61afc264979fbe3b64dc72da5225743b0346714a"
+    }
+]

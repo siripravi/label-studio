@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {{width}} {{height}}" width="{{width}}mm" height="{{height}}mm">
+  <defs>
+    
+    <pattern id="circlePattern" patternUnits="userSpaceOnUse" width="4" height="4">
+      <circle cx="2" cy="2" r="1.15" fill="{{globals.accent}}" />
+    </pattern>
+
+    
+    <clipPath id="photoClip">
+      <ellipse cx="19.004391" cy="26.112061" rx="13.972256" ry="14.50965" />
+    </clipPath>
+  </defs>
+ 
+  <ellipse cx="19.004391" cy="26.112061" rx="13.972256" ry="14.50965" fill="none" stroke="url(#circlePattern)" stroke-width="2.2" />
+        <image href="{{student_photo}}" xlink:href="{{student_photo}}" x="10" y="10" width="80" height="80" />
+
+</svg>
