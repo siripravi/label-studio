@@ -1,165 +1,195 @@
 {
     "id": 3,
-    "title": "Photo clip test with student info --1",
-    "type": "design_template",
-    "variant_name": null,
-    "default_layout_format": "horizontal",
+    "name": "CR80 Badge",
+    "sides": "one-sided",
     "dimensions": {
-        "horizontal": {
-            "x": 0,
-            "y": 0,
-            "width": 85.6,
-            "height": 54
-        },
-        "vertical": {
-            "x": 0,
-            "y": 0,
-            "width": 54,
-            "height": 85.6
-        }
+        "width_mm": 99.1,
+        "height_mm": 67.7
     },
-    "token_defaults": {
-        "_layout_id": 3,
+    "tokens": [
+        "font_heading",
+        "school_name",
+        "student_photo",
+        "font_body",
+        "student_name",
+        "class_name",
+        "subject_name",
+        "roll_no",
+        "font_secondary"
+    ],
+    "token_config": {
+        "font_heading": {
+            "scope": "system",
+            "type": "font",
+            "label": "font heading",
+            "default": "'Lato', sans-serif"
+        },
+        "school_name": {
+            "scope": "row",
+            "type": "text",
+            "label": "school name",
+            "default": ""
+        },
         "student_photo": {
-            "default": "/uploads/defaults/student_placeholder.jpg",
-            "label": "Student Photo URL",
-            "input_scope": "batch",
+            "scope": "batch",
             "type": "image",
-            "required": false
+            "label": "student photo",
+            "default": ""
+        },
+        "font_body": {
+            "scope": "system",
+            "type": "font",
+            "label": "font body",
+            "default": "'Lato', sans-serif"
         },
         "student_name": {
-            "default": "John Doe",
-            "label": "Student Name",
-            "input_scope": "batch",
+            "scope": "batch",
             "type": "text",
-            "required": true
+            "label": "student name",
+            "default": ""
         },
-        "class_grade": {
-            "default": "10-A",
-            "label": "Class / Grade",
-            "input_scope": "row",
+        "class_name": {
+            "scope": "batch",
             "type": "text",
-            "required": false
+            "label": "class name",
+            "default": ""
+        },
+        "subject_name": {
+            "scope": "row",
+            "type": "text",
+            "label": "subject name",
+            "default": ""
         },
         "roll_no": {
-            "default": "123-26",
-            "label": "Roll No.",
-            "input_scope": "batch",
+            "scope": "batch",
             "type": "text",
-            "required": false
+            "label": "roll no",
+            "default": ""
         },
-        "blood_group": {
-            "default": "AB+",
-            "label": "Blood Grp.",
-            "input_scope": "batch",
-            "type": "text",
-            "required": false
-        },
-        "globals_accent": {
-            "default": "[globals.accent]",
-            "label": "globals_accent",
-            "input_scope": "system",
-            "type": "text",
-            "required": false
-        },
-        "font_base": {
-            "default": "helvetica",
-            "label": "Theme base font",
-            "input_scope": "system",
-            "type": "text",
-            "required": false
+        "font_secondary": {
+            "scope": "system",
+            "type": "font",
+            "label": "font secondary",
+            "default": "'Lato', sans-serif"
         }
     },
-    "svg_defs": [
-        "<linearGradient id=\"t3_front_l0_book_label_header_grad_t3_front_l0\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"{{globals.primary}}\"/><stop offset=\"100%\" stop-color=\"{{globals.secondary}}\"/></linearGradient>",
-        "<clipPath id=\"t3_front_lay_3_clip_right\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"66\" cy=\"32\" r=\"16\" /></clipPath>"
-    ],
-    "layers": [
+    "themes": [
         {
-            "id": 119,
-            "layer_key": "front_layer_0",
-            "label": "Student Info Test 001",
-            "side": "front",
-            "root_svg": "<g><defs/><rect x=\"0\" y=\"0\" width=\"85.6\" height=\"54\" rx=\"3.5\" fill=\"none\"/><path d=\"M 0 3.5 Q 0 0 3.5 0 L 82.1 0 Q 85.6 0 85.6 3.5 L 85.6 11.5 L 0 11.5 Z\" fill=\"url(#t3_front_l0_book_label_header_grad_t3_front_l0)\"/><rect x=\"0.4\" y=\"0.4\" width=\"84.8\" height=\"53.2\" rx=\"3.2\" fill=\"none\" stroke=\"{{globals.primary}}\" stroke-width=\"0.8\"/></g>",
-            "sort_order": 0,
-            "z_index": 0,
-            "is_visible": true,
-            "blueprint_id": 76,
-            "layout_override_id": null,
-            "token_overrides": {
-                "side": "front"
+            "id": "default",
+            "name": "Default Slate",
+            "globals": {
+                "primary": "#1e3a8a",
+                "secondary": "#2563eb",
+                "accent": "#0ea5e9",
+                "text_dark": "#0f172a",
+                "text_muted": "#64748b"
             },
-            "element_overrides": {
-                "offset_x": 0,
-                "offset_y": 0,
-                "scale": 1
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "teal",
+            "name": "Teal Campus",
+            "globals": {
+                "primary": "#0f766e",
+                "secondary": "#14b8a6",
+                "accent": "#0d9488",
+                "text_dark": "#0f172a",
+                "text_muted": "#475569"
             },
-            "clip_overrides": [],
-            "layer_transform": {
-                "x": 0,
-                "y": 0,
-                "scale": 1
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "cobalt",
+            "name": "Cobalt Academic",
+            "globals": {
+                "primary": "#1e40af",
+                "secondary": "#3b82f6",
+                "accent": "#f59e0b",
+                "text_dark": "#111827",
+                "text_muted": "#64748b"
             },
-            "elements": [
-                {
-                    "id": "el_student-photo-plain_1797312544576_2",
-                    "type": "raw_svg",
-                    "name": "Student Photo Plain",
-                    "x": 46,
-                    "y": 16,
-                    "width": 32,
-                    "height": 32,
-                    "region": "right",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><image href=\"{{student_photo}}\" xlink:href=\"{{student_photo}}\" x=\"0\" y=\"0\" width=\"32\" height=\"32\" preserveAspectRatio=\"xMidYMid slice\"/></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 11,
-                    "alignment_mode": "",
-                    "_region_key": "right",
-                    "_clip_shape": "circle",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "lay_3_clip_right",
-                    "_region_x": 46,
-                    "_region_y": 16,
-                    "_region_w": 32,
-                    "_region_h": 32
-                },
-                {
-                    "id": "el_student-info_1797312436043_1",
-                    "type": "raw_svg",
-                    "name": "Student Info",
-                    "x": 4,
-                    "y": 12,
-                    "width": 54.5,
-                    "height": 28,
-                    "region": "left",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><g><g transform=\"translate(4, 12)\"><text x=\"0\" y=\"3.5\" font-family=\"{{font_base}}\" font-size=\"3.2\" font-weight=\"bold\" fill=\"#333\">{{student_name}}</text><text x=\"0\" y=\"9.5\" font-family=\"{{font_base}}\" font-size=\"4.2\" fill=\"#666\">Blood Group: {{class_grade}}</text><text x=\"0\" y=\"15.5\" font-family=\"{{font_base}}\" font-size=\"4.2\" fill=\"#666\">{{blood_group}}</text></g></g></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 3,
-                    "alignment_mode": "",
-                    "_region_key": "left",
-                    "_clip_shape": "none",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "",
-                    "_region_x": 4,
-                    "_region_y": 12,
-                    "_region_w": 54.5,
-                    "_region_h": 28
-                }
-            ]
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
         }
     ],
-    "elements": [],
+    "layer_count": 5,
+    "layers": [
+        {
+            "id": "svg-1798102149802",
+            "type": "svg",
+            "name": "SCTS_BL_002_IS",
+            "x": 0,
+            "y": 0,
+            "width": 99,
+            "height": 63.5,
+            "svgContent": "<svg\n   viewBox=\"0 0 99.1 67.699997\"\n   width=\"99.099998mm\"\n   height=\"67.699997mm\"\n   id=\"svg10\"\n   version=\"1.1\"\n   xmlns:xlink=\"http://www.w3.org/1999/xlink\"\n   xmlns=\"http://www.w3.org/2000/svg\"\n   xmlns:svg=\"http://www.w3.org/2000/svg\">\n   <defs\n      id=\"defs2\">\n      <linearGradient\n         id=\"book_label_header_grad_default\"\n         x1=\"0\"\n         y1=\"0\"\n         x2=\"31.375149\"\n         y2=\"0\"\n         gradientTransform=\"matrix(3.0510267,0,0,0.36653212,1.1433051,2.1166667)\"\n         gradientUnits=\"userSpaceOnUse\">\n         <stop\n            offset=\"0%\"\n            stop-color=\"#1e3a8a\"\n            id=\"stop1\" />\n         <stop\n            offset=\"100%\"\n            stop-color=\"#2563eb\"\n            id=\"stop2\" />\n      </linearGradient>\n      <clipPath\n         id=\"studentCircleClip_default\">\n         <circle\n            cx=\"14\"\n            cy=\"14\"\n            r=\"14\"\n            id=\"circle2\" />\n      </clipPath>\n      <filter\n         style=\"color-interpolation-filters:sRGB\"\n         id=\"filter1\"\n         x=\"-0.73811207\"\n         y=\"-5.6619621\"\n         width=\"2.4762241\"\n         height=\"12.323924\">\n         <feGaussianBlur\n            stdDeviation=\"12.564611\"\n            id=\"feGaussianBlur1\" />\n      </filter>\n   </defs>\n   <rect\n      x=\"0\"\n      y=\"0\"\n      width=\"98.503014\"\n      height=\"67.393005\"\n      rx=\"4.0275764\"\n      fill=\"#ffffff\"\n      id=\"rect2\"\n      style=\"stroke-width:1.19839\" />\n   <path\n      d=\"m 1.1433051,5.6166668 q 0,-3.5000001 3.9140475,-3.5000001 H 92.955674 q 3.914048,0 3.914048,3.5000001 V 13.616668 H 1.1433051 Z\"\n      fill=\"url(#book_label_header_grad_default)\"\n      id=\"path2\"\n      style=\"fill:url(#book_label_header_grad_default);stroke-width:1.05749\" />\n   <rect\n      x=\"0.47236621\"\n      y=\"1.0015329\"\n      width=\"97.558289\"\n      height=\"64.488319\"\n      rx=\"3.6814446\"\n      fill=\"none\"\n      stroke=\"#0ea5e9\"\n      stroke-width=\"0.944732\"\n      id=\"rect3\" />\n   <g\n      transform=\"matrix(1.1857746,0,0,1,3.3081803,3.4633496)\"\n      id=\"g4\">\n      <text\n         x=\"1.5\"\n         y=\"5.1999998\"\n         font-family=\"{{font_heading}}\"\n         font-size=\"3.8px\"\n         font-weight=\"bold\"\n         fill=\"#ffffff\"\n         id=\"text3\">{{school_name}}\n      </text>\n      <rect\n         x=\"58.599998\"\n         y=\"1.2\"\n         width=\"19.5\"\n         height=\"5.1999998\"\n         rx=\"1.6\"\n         fill=\"#0ea5e9\"\n         id=\"rect4\" />\n      <text\n         x=\"68.349998\"\n         y=\"4.6999998\"\n         text-anchor=\"middle\"\n         font-family=\"'DejaVu Sans', Arial, sans-serif\"\n         font-size=\"2.6px\"\n         font-weight=\"bold\"\n         fill=\"#ffffff\"\n         id=\"text4\">BOOK LABEL\n      </text>\n   </g>\n   <g\n      transform=\"matrix(1.1499914,0,0,1.1499914,1.7459542,22.270962)\"\n      id=\"g5\">\n      <circle\n         cx=\"14\"\n         cy=\"14\"\n         r=\"14\"\n         fill=\"#e5e7eb\"\n         id=\"circle4\" />\n      <image\n         id=\"student_photo_img\"\n         clip-path=\"url(#studentCircleClip_default)\"\n         x=\"0\"\n         y=\"0\"\n         width=\"28\"\n         height=\"28\"\n         preserveAspectRatio=\"xMidYMid slice\"\n         href=\"{{student_photo}}\"\n         xlink:href=\"{{student_photo}}\" />\n   </g>\n   <g\n      transform=\"translate(36.995839,21.850004)\"\n      id=\"g6\">\n      <text\n         x=\"0\"\n         y=\"2.8\"\n         font-family=\"'DejaVu Sans', Arial, sans-serif\"\n         font-size=\"2.5px\"\n         font-weight=\"bold\"\n         fill=\"#64748b\"\n         id=\"text5\">STUDENT NAME\n      </text>\n      <text\n         x=\"0\"\n         y=\"7.5999999\"\n         font-family=\"{{font_body}}\"\n         font-size=\"4.4px\"\n         font-weight=\"bold\"\n         fill=\"#0f172a\"\n         id=\"text6\">{{student_name}}\n      </text>\n      <line\n         x1=\"0\"\n         y1=\"9.6000004\"\n         x2=\"53.5\"\n         y2=\"9.6000004\"\n         stroke=\"#cbd5e1\"\n         stroke-width=\"0.35\"\n         stroke-dasharray=\"1.2, 0.8\"\n         id=\"line6\" />\n   </g>\n   <g\n      transform=\"translate(33.29167,32.762503)\"\n      id=\"g8\">\n      <text\n         x=\"5.8208332\"\n         y=\"2.8\"\n         font-family=\"'DejaVu Sans', Arial, sans-serif\"\n         font-size=\"2.5px\"\n         font-weight=\"bold\"\n         fill=\"#64748b\"\n         id=\"text7\">CLASS / SUBJECT\n      </text>\n      <text\n         x=\"3.7041667\"\n         y=\"7.5999999\"\n         font-family=\"{{font_body}}\"\n         font-size=\"3.8px\"\n         font-weight=\"bold\"\n         fill=\"#0f172a\"\n         id=\"text8\">{{class_name}} \u00b7 {{subject_name}}\n      </text>\n      <line\n         x1=\"3.7041667\"\n         y1=\"9.6000004\"\n         x2=\"57.20417\"\n         y2=\"9.6000004\"\n         stroke=\"#cbd5e1\"\n         stroke-width=\"0.35\"\n         stroke-dasharray=\"1.2, 0.8\"\n         id=\"line8\" />\n   </g>\n   <g\n      transform=\"translate(38.054173,44.204169)\"\n      id=\"g10\">\n      <text\n         x=\"0\"\n         y=\"2.5999999\"\n         font-family=\"'DejaVu Sans', Arial, sans-serif\"\n         font-size=\"2.4px\"\n         font-weight=\"bold\"\n         fill=\"#64748b\"\n         id=\"text9\">ROLL / BOOK NO.\n      </text>\n      <text\n         x=\"0\"\n         y=\"6.8000002\"\n         font-family=\"{{font_body}}\"\n         font-size=\"3.5px\"\n         font-weight=\"bold\"\n         fill=\"#1e3a8a\"\n         id=\"text10\">{{roll_no}}\n      </text>\n   </g>\n   <text\n      xml:space=\"preserve\"\n      style=\"font-size:5.19px;font-family:'{{font_secondary}};font-weight:600;letter-spacing:0.6px;opacity:0.65;fill:#334155\"\n      x=\"19.594292\"\n      y=\"23.436888\"\n      id=\"text1\"\n      transform=\"matrix(1.2486026,0,0,0.73004074,-0.26116996,2.0660719)\">\n  <tspan id=\"tspan1\" x=\"19.594292\" y=\"23.436888\">This Book Belongs To</tspan>\n   </text>\n</svg>",
+            "tokens": [
+                "font_heading",
+                "school_name",
+                "student_photo",
+                "font_body",
+                "student_name",
+                "class_name",
+                "subject_name",
+                "roll_no",
+                "font_secondary"
+            ]
+        },
+        {
+            "id": "svg-1798104558558",
+            "type": "svg",
+            "name": "whatsapp",
+            "x": 59.5,
+            "y": 59.5,
+            "width": 8,
+            "height": 8.5,
+            "svgContent": "<svg\n   width=\"8mm\"\n   height=\"8mm\"\n   viewBox=\"0 0 8 8\"\n   version=\"1.1\"\n   id=\"svg1\"\n   xmlns=\"http://www.w3.org/2000/svg\"\n   xmlns:svg=\"http://www.w3.org/2000/svg\">\n  <defs\n     id=\"defs1\">\n    <clipPath\n       id=\"clip-84\">\n      <path\n         clip-rule=\"nonzero\"\n         d=\"m 1904,386 h 224 v 224 h -224 z m 0,0\"\n         id=\"path3536\" />\n    </clipPath>\n    <clipPath\n       id=\"clip-85\">\n      <path\n         clip-rule=\"nonzero\"\n         d=\"m 2052.2109,609.74609 h -71.9101 c -41.7227,0 -75.5508,-33.82422 -75.5508,-75.55078 v -71.90625 c 0,-41.72656 33.8281,-75.55078 75.5508,-75.55078 h 71.9101 c 41.7188,0 75.5508,33.82422 75.5508,75.55078 v 71.90625 c 0,41.72656 -33.832,75.55078 -75.5508,75.55078 z m 0,0\"\n         id=\"path3537\" />\n    </clipPath>\n    <clipPath\n       id=\"clip-86\">\n      <path\n         clip-rule=\"nonzero\"\n         d=\"m 2052.2109,609.74609 h -71.9101 c -41.7227,0 -75.5508,-33.82422 -75.5508,-75.55078 v -71.90625 c 0,-41.72656 33.8281,-75.55078 75.5508,-75.55078 h 71.9101 c 41.7188,0 75.5508,33.82422 75.5508,75.55078 v 71.90625 c 0,41.72656 -33.832,75.55078 -75.5508,75.55078\"\n         id=\"path3538\" />\n    </clipPath>\n    <linearGradient\n       id=\"linear-pattern-27\"\n       gradientUnits=\"userSpaceOnUse\"\n       x1=\"-0.0207614\"\n       y1=\"0\"\n       x2=\"1.024677\"\n       y2=\"0\"\n       gradientTransform=\"matrix(-185.14,235.469,-235.469,-185.14,2109.19,380.049)\">\n      <stop\n         offset=\"0\"\n         stop-color=\"rgb(37.646484%, 98.822021%, 48.626709%)\"\n         stop-opacity=\"1\"\n         id=\"stop3538\" />\n      <stop\n         offset=\"0.03125\"\n         stop-color=\"rgb(37.594604%, 98.646545%, 48.562622%)\"\n         stop-opacity=\"1\"\n         id=\"stop3539\" />\n      <stop\n         offset=\"0.0390625\"\n         stop-color=\"rgb(37.507629%, 98.352051%, 48.457336%)\"\n         stop-opacity=\"1\"\n         id=\"stop3540\" />\n      <stop\n         offset=\"0.046875\"\n         stop-color=\"rgb(37.437439%, 98.110962%, 48.370361%)\"\n         stop-opacity=\"1\"\n         id=\"stop3541\" />\n      <stop\n         offset=\"0.0546875\"\n         stop-color=\"rgb(37.367249%, 97.871399%, 48.283386%)\"\n         stop-opacity=\"1\"\n         id=\"stop3542\" />\n      <stop\n         offset=\"0.0625\"\n         stop-color=\"rgb(37.297058%, 97.631836%, 48.197937%)\"\n         stop-opacity=\"1\"\n         id=\"stop3543\" />\n      <stop\n         offset=\"0.0703125\"\n         stop-color=\"rgb(37.226868%, 97.390747%, 48.110962%)\"\n         stop-opacity=\"1\"\n         id=\"stop3544\" />\n      <stop\n         offset=\"0.078125\"\n         stop-color=\"rgb(37.155151%, 97.151184%, 48.023987%)\"\n         stop-opacity=\"1\"\n         id=\"stop3545\" />\n      <stop\n         offset=\"0.0859375\"\n         stop-color=\"rgb(37.084961%, 96.910095%, 47.938538%)\"\n         stop-opacity=\"1\"\n         id=\"stop3546\" />\n      <stop\n         offset=\"0.09375\"\n         stop-color=\"rgb(37.014771%, 96.670532%, 47.851562%)\"\n         stop-opacity=\"1\"\n         id=\"stop3547\" />\n      <stop\n         offset=\"0.101562\"\n         stop-color=\"rgb(36.94458%, 96.429443%, 47.764587%)\"\n         stop-opacity=\"1\"\n         id=\"stop3548\" />\n      <stop\n         offset=\"0.109375\"\n         stop-color=\"rgb(36.87439%, 96.18988%, 47.679138%)\"\n         stop-opacity=\"1\"\n         id=\"stop3549\" />\n      <stop\n         offset=\"0.117188\"\n         stop-color=\"rgb(36.804199%, 95.950317%, 47.592163%)\"\n         stop-opacity=\"1\"\n         id=\"stop3550\" />\n      <stop\n         offset=\"0.125\"\n         stop-color=\"rgb(36.732483%, 95.709229%, 47.505188%)\"\n         stop-opacity=\"1\"\n         id=\"stop3551\" />\n      <stop\n         offset=\"0.132813\"\n         stop-color=\"rgb(36.662292%, 95.469666%, 47.419739%)\"\n         stop-opacity=\"1\"\n         id=\"stop3552\" />\n      <stop\n         offset=\"0.140625\"\n         stop-color=\"rgb(36.592102%, 95.228577%, 47.332764%)\"\n         stop-opacity=\"1\"\n         id=\"stop3553\" />\n      <stop\n         offset=\"0.148438\"\n         stop-color=\"rgb(36.521912%, 94.989014%, 47.245789%)\"\n         stop-opacity=\"1\"\n         id=\"stop3554\" />\n      <stop\n         offset=\"0.15625\"\n         stop-color=\"rgb(36.451721%, 94.747925%, 47.160339%)\"\n         stop-opacity=\"1\"\n         id=\"stop3555\" />\n      <stop\n         offset=\"0.164062\"\n         stop-color=\"rgb(36.381531%, 94.508362%, 47.073364%)\"\n         stop-opacity=\"1\"\n         id=\"stop3556\" />\n      <stop\n         offset=\"0.171875\"\n         stop-color=\"rgb(36.309814%, 94.268799%, 46.986389%)\"\n         stop-opacity=\"1\"\n         id=\"stop3557\" />\n      <stop\n         offset=\"0.179688\"\n         stop-color=\"rgb(36.239624%, 94.02771%, 46.90094%)\"\n         stop-opacity=\"1\"\n         id=\"stop3558\" />\n      <stop\n         offset=\"0.1875\"\n         stop-color=\"rgb(36.169434%, 93.788147%, 46.813965%)\"\n         stop-opacity=\"1\"\n         id=\"stop3559\" />\n      <stop\n         offset=\"0.195312\"\n         stop-color=\"rgb(36.099243%, 93.547058%, 46.72699%)\"\n         stop-opacity=\"1\"\n         id=\"stop3560\" />\n      <stop\n         offset=\"0.203125\"\n         stop-color=\"rgb(36.029053%, 93.307495%, 46.641541%)\"\n         stop-opacity=\"1\"\n         id=\"stop3561\" />\n      <stop\n         offset=\"0.210938\"\n         stop-color=\"rgb(35.957336%, 93.066406%, 46.554565%)\"\n         stop-opacity=\"1\"\n         id=\"stop3562\" />\n      <stop\n         offset=\"0.21875\"\n         stop-color=\"rgb(35.887146%, 92.826843%, 46.46759%)\"\n         stop-opacity=\"1\"\n         id=\"stop3563\" />\n      <stop\n         offset=\"0.226562\"\n         stop-color=\"rgb(35.816956%, 92.58728%, 46.380615%)\"\n         stop-opacity=\"1\"\n         id=\"stop3564\" />\n      <stop\n         offset=\"0.234375\"\n         stop-color=\"rgb(35.746765%, 92.346191%, 46.295166%)\"\n         stop-opacity=\"1\"\n         id=\"stop3565\" />\n      <stop\n         offset=\"0.242187\"\n         stop-color=\"rgb(35.676575%, 92.106628%, 46.208191%)\"\n         stop-opacity=\"1\"\n         id=\"stop3566\" />\n      <stop\n         offset=\"0.25\"\n         stop-color=\"rgb(35.606384%, 91.86554%, 46.121216%)\"\n         stop-opacity=\"1\"\n         id=\"stop3567\" />\n      <stop\n         offset=\"0.257812\"\n         stop-color=\"rgb(35.534668%, 91.625977%, 46.035767%)\"\n         stop-opacity=\"1\"\n         id=\"stop3568\" />\n      <stop\n         offset=\"0.265625\"\n         stop-color=\"rgb(35.464478%, 91.384888%, 45.948792%)\"\n         stop-opacity=\"1\"\n         id=\"stop3569\" />\n      <stop\n         offset=\"0.273438\"\n         stop-color=\"rgb(35.394287%, 91.145325%, 45.861816%)\"\n         stop-opacity=\"1\"\n         id=\"stop3570\" />\n      <stop\n         offset=\"0.28125\"\n         stop-color=\"rgb(35.324097%, 90.905762%, 45.776367%)\"\n         stop-opacity=\"1\"\n         id=\"stop3571\" />\n      <stop\n         offset=\"0.289063\"\n         stop-color=\"rgb(35.253906%, 90.664673%, 45.689392%)\"\n         stop-opacity=\"1\"\n         id=\"stop3572\" />\n      <stop\n         offset=\"0.296875\"\n         stop-color=\"rgb(35.18219%, 90.42511%, 45.602417%)\"\n         stop-opacity=\"1\"\n         id=\"stop3573\" />\n      <stop\n         offset=\"0.304688\"\n         stop-color=\"rgb(35.112%, 90.184021%, 45.516968%)\"\n         stop-opacity=\"1\"\n         id=\"stop3574\" />\n      <stop\n         offset=\"0.3125\"\n         stop-color=\"rgb(35.041809%, 89.944458%, 45.429993%)\"\n         stop-opacity=\"1\"\n         id=\"stop3575\" />\n      <stop\n         offset=\"0.320312\"\n         stop-color=\"rgb(34.971619%, 89.703369%, 45.343018%)\"\n         stop-opacity=\"1\"\n         id=\"stop3576\" />\n      <stop\n         offset=\"0.328125\"\n         stop-color=\"rgb(34.901428%, 89.463806%, 45.257568%)\"\n         stop-opacity=\"1\"\n         id=\"stop3577\" />\n      <stop\n         offset=\"0.335938\"\n         stop-color=\"rgb(34.831238%, 89.224243%, 45.170593%)\"\n         stop-opacity=\"1\"\n         id=\"stop3578\" />\n      <stop\n         offset=\"0.34375\"\n         stop-color=\"rgb(34.759521%, 88.983154%, 45.083618%)\"\n         stop-opacity=\"1\"\n         id=\"stop3579\" />\n      <stop\n         offset=\"0.351562\"\n         stop-color=\"rgb(34.689331%, 88.743591%, 44.998169%)\"\n         stop-opacity=\"1\"\n         id=\"stop3580\" />\n      <stop\n         offset=\"0.359375\"\n         stop-color=\"rgb(34.619141%, 88.502502%, 44.911194%)\"\n         stop-opacity=\"1\"\n         id=\"stop3581\" />\n      <stop\n         offset=\"0.367188\"\n         stop-color=\"rgb(34.54895%, 88.262939%, 44.824219%)\"\n         stop-opacity=\"1\"\n         id=\"stop3582\" />\n      <stop\n         offset=\"0.375\"\n         stop-color=\"rgb(34.47876%, 88.021851%, 44.73877%)\"\n         stop-opacity=\"1\"\n         id=\"stop3583\" />\n      <stop\n         offset=\"0.382812\"\n         stop-color=\"rgb(34.407043%, 87.782288%, 44.651794%)\"\n         stop-opacity=\"1\"\n         id=\"stop3584\" />\n      <stop\n         offset=\"0.390625\"\n         stop-color=\"rgb(34.336853%, 87.542725%, 44.564819%)\"\n         stop-opacity=\"1\"\n         id=\"stop3585\" />\n      <stop\n         offset=\"0.398438\"\n         stop-color=\"rgb(34.266663%, 87.301636%, 44.47937%)\"\n         stop-opacity=\"1\"\n         id=\"stop3586\" />\n      <stop\n         offset=\"0.40625\"\n         stop-color=\"rgb(34.196472%, 87.062073%, 44.392395%)\"\n         stop-opacity=\"1\"\n         id=\"stop3587\" />\n      <stop\n         offset=\"0.414062\"\n         stop-color=\"rgb(34.126282%, 86.820984%, 44.30542%)\"\n         stop-opacity=\"1\"\n         id=\"stop3588\" />\n      <stop\n         offset=\"0.421875\"\n         stop-color=\"rgb(34.056091%, 86.581421%, 44.219971%)\"\n         stop-opacity=\"1\"\n         id=\"stop3589\" />\n      <stop\n         offset=\"0.429688\"\n         stop-color=\"rgb(33.984375%, 86.340332%, 44.132996%)\"\n         stop-opacity=\"1\"\n         id=\"stop3590\" />\n      <stop\n         offset=\"0.4375\"\n         stop-color=\"rgb(33.914185%, 86.100769%, 44.046021%)\"\n         stop-opacity=\"1\"\n         id=\"stop3591\" />\n      <stop\n         offset=\"0.445312\"\n         stop-color=\"rgb(33.843994%, 85.861206%, 43.960571%)\"\n         stop-opacity=\"1\"\n         id=\"stop3592\" />\n      <stop\n         offset=\"0.453125\"\n         stop-color=\"rgb(33.773804%, 85.620117%, 43.873596%)\"\n         stop-opacity=\"1\"\n         id=\"stop3593\" />\n      <stop\n         offset=\"0.460937\"\n         stop-color=\"rgb(33.703613%, 85.380554%, 43.786621%)\"\n         stop-opacity=\"1\"\n         id=\"stop3594\" />\n      <stop\n         offset=\"0.46875\"\n         stop-color=\"rgb(33.631897%, 85.139465%, 43.701172%)\"\n         stop-opacity=\"1\"\n         id=\"stop3595\" />\n      <stop\n         offset=\"0.476562\"\n         stop-color=\"rgb(33.561707%, 84.899902%, 43.614197%)\"\n         stop-opacity=\"1\"\n         id=\"stop3596\" />\n      <stop\n         offset=\"0.484375\"\n         stop-color=\"rgb(33.491516%, 84.658813%, 43.527222%)\"\n         stop-opacity=\"1\"\n         id=\"stop3597\" />\n      <stop\n         offset=\"0.492187\"\n         stop-color=\"rgb(33.421326%, 84.41925%, 43.441772%)\"\n         stop-opacity=\"1\"\n         id=\"stop3598\" />\n      <stop\n         offset=\"0.5\"\n         stop-color=\"rgb(33.351135%, 84.179688%, 43.354797%)\"\n         stop-opacity=\"1\"\n         id=\"stop3599\" />\n      <stop\n         offset=\"0.507813\"\n         stop-color=\"rgb(33.280945%, 83.938599%, 43.267822%)\"\n         stop-opacity=\"1\"\n         id=\"stop3600\" />\n      <stop\n         offset=\"0.515625\"\n         stop-color=\"rgb(33.209229%, 83.699036%, 43.182373%)\"\n         stop-opacity=\"1\"\n         id=\"stop3601\" />\n      <stop\n         offset=\"0.523438\"\n         stop-color=\"rgb(33.139038%, 83.457947%, 43.095398%)\"\n         stop-opacity=\"1\"\n         id=\"stop3602\" />\n      <stop\n         offset=\"0.53125\"\n         stop-color=\"rgb(33.068848%, 83.218384%, 43.008423%)\"\n         stop-opacity=\"1\"\n         id=\"stop3603\" />\n      <stop\n         offset=\"0.539062\"\n         stop-color=\"rgb(32.998657%, 82.977295%, 42.921448%)\"\n         stop-opacity=\"1\"\n         id=\"stop3604\" />\n      <stop\n         offset=\"0.546875\"\n         stop-color=\"rgb(32.928467%, 82.737732%, 42.835999%)\"\n         stop-opacity=\"1\"\n         id=\"stop3605\" />\n      <stop\n         offset=\"0.554688\"\n         stop-color=\"rgb(32.858276%, 82.498169%, 42.749023%)\"\n         stop-opacity=\"1\"\n         id=\"stop3606\" />\n      <stop\n         offset=\"0.5625\"\n         stop-color=\"rgb(32.78656%, 82.25708%, 42.662048%)\"\n         stop-opacity=\"1\"\n         id=\"stop3607\" />\n      <stop\n         offset=\"0.570312\"\n         stop-color=\"rgb(32.71637%, 82.017517%, 42.576599%)\"\n         stop-opacity=\"1\"\n         id=\"stop3608\" />\n      <stop\n         offset=\"0.578125\"\n         stop-color=\"rgb(32.646179%, 81.776428%, 42.489624%)\"\n         stop-opacity=\"1\"\n         id=\"stop3609\" />\n      <stop\n         offset=\"0.585938\"\n         stop-color=\"rgb(32.575989%, 81.536865%, 42.402649%)\"\n         stop-opacity=\"1\"\n         id=\"stop3610\" />\n      <stop\n         offset=\"0.59375\"\n         stop-color=\"rgb(32.505798%, 81.295776%, 42.3172%)\"\n         stop-opacity=\"1\"\n         id=\"stop3611\" />\n      <stop\n         offset=\"0.601563\"\n         stop-color=\"rgb(32.434082%, 81.056213%, 42.230225%)\"\n         stop-opacity=\"1\"\n         id=\"stop3612\" />\n      <stop\n         offset=\"0.609375\"\n         stop-color=\"rgb(32.363892%, 80.81665%, 42.14325%)\"\n         stop-opacity=\"1\"\n         id=\"stop3613\" />\n      <stop\n         offset=\"0.617188\"\n         stop-color=\"rgb(32.293701%, 80.575562%, 42.0578%)\"\n         stop-opacity=\"1\"\n         id=\"stop3614\" />\n      <stop\n         offset=\"0.625\"\n         stop-color=\"rgb(32.223511%, 80.335999%, 41.970825%)\"\n         stop-opacity=\"1\"\n         id=\"stop3615\" />\n      <stop\n         offset=\"0.632812\"\n         stop-color=\"rgb(32.15332%, 80.09491%, 41.88385%)\"\n         stop-opacity=\"1\"\n         id=\"stop3616\" />\n      <stop\n         offset=\"0.640625\"\n         stop-color=\"rgb(32.08313%, 79.855347%, 41.798401%)\"\n         stop-opacity=\"1\"\n         id=\"stop3617\" />\n      <stop\n         offset=\"0.648438\"\n         stop-color=\"rgb(32.011414%, 79.614258%, 41.711426%)\"\n         stop-opacity=\"1\"\n         id=\"stop3618\" />\n      <stop\n         offset=\"0.65625\"\n         stop-color=\"rgb(31.941223%, 79.374695%, 41.624451%)\"\n         stop-opacity=\"1\"\n         id=\"stop3619\" />\n      <stop\n         offset=\"0.664062\"\n         stop-color=\"rgb(31.871033%, 79.133606%, 41.539001%)\"\n         stop-opacity=\"1\"\n         id=\"stop3620\" />\n      <stop\n         offset=\"0.671875\"\n         stop-color=\"rgb(31.800842%, 78.894043%, 41.452026%)\"\n         stop-opacity=\"1\"\n         id=\"stop3621\" />\n      <stop\n         offset=\"0.679688\"\n         stop-color=\"rgb(31.730652%, 78.65448%, 41.365051%)\"\n         stop-opacity=\"1\"\n         id=\"stop3622\" />\n      <stop\n         offset=\"0.6875\"\n         stop-color=\"rgb(31.658936%, 78.413391%, 41.279602%)\"\n         stop-opacity=\"1\"\n         id=\"stop3623\" />\n      <stop\n         offset=\"0.695312\"\n         stop-color=\"rgb(31.588745%, 78.173828%, 41.192627%)\"\n         stop-opacity=\"1\"\n         id=\"stop3624\" />\n      <stop\n         offset=\"0.703125\"\n         stop-color=\"rgb(31.518555%, 77.932739%, 41.105652%)\"\n         stop-opacity=\"1\"\n         id=\"stop3625\" />\n      <stop\n         offset=\"0.710938\"\n         stop-color=\"rgb(31.448364%, 77.693176%, 41.020203%)\"\n         stop-opacity=\"1\"\n         id=\"stop3626\" />\n      <stop\n         offset=\"0.71875\"\n         stop-color=\"rgb(31.378174%, 77.452087%, 40.933228%)\"\n         stop-opacity=\"1\"\n         id=\"stop3627\" />\n      <stop\n         offset=\"0.726562\"\n         stop-color=\"rgb(31.307983%, 77.212524%, 40.846252%)\"\n         stop-opacity=\"1\"\n         id=\"stop3628\" />\n      <stop\n         offset=\"0.734375\"\n         stop-color=\"rgb(31.236267%, 76.972961%, 40.760803%)\"\n         stop-opacity=\"1\"\n         id=\"stop3629\" />\n      <stop\n         offset=\"0.742188\"\n         stop-color=\"rgb(31.166077%, 76.731873%, 40.673828%)\"\n         stop-opacity=\"1\"\n         id=\"stop3630\" />\n      <stop\n         offset=\"0.75\"\n         stop-color=\"rgb(31.095886%, 76.49231%, 40.586853%)\"\n         stop-opacity=\"1\"\n         id=\"stop3631\" />\n      <stop\n         offset=\"0.757812\"\n         stop-color=\"rgb(31.025696%, 76.251221%, 40.501404%)\"\n         stop-opacity=\"1\"\n         id=\"stop3632\" />\n      <stop\n         offset=\"0.765625\"\n         stop-color=\"rgb(30.955505%, 76.011658%, 40.414429%)\"\n         stop-opacity=\"1\"\n         id=\"stop3633\" />\n      <stop\n         offset=\"0.773438\"\n         stop-color=\"rgb(30.883789%, 75.770569%, 40.327454%)\"\n         stop-opacity=\"1\"\n         id=\"stop3634\" />\n      <stop\n         offset=\"0.78125\"\n         stop-color=\"rgb(30.813599%, 75.531006%, 40.242004%)\"\n         stop-opacity=\"1\"\n         id=\"stop3635\" />\n      <stop\n         offset=\"0.789062\"\n         stop-color=\"rgb(30.743408%, 75.291443%, 40.155029%)\"\n         stop-opacity=\"1\"\n         id=\"stop3636\" />\n      <stop\n         offset=\"0.796875\"\n         stop-color=\"rgb(30.673218%, 75.050354%, 40.068054%)\"\n         stop-opacity=\"1\"\n         id=\"stop3637\" />\n      <stop\n         offset=\"0.804688\"\n         stop-color=\"rgb(30.603027%, 74.810791%, 39.982605%)\"\n         stop-opacity=\"1\"\n         id=\"stop3638\" />\n      <stop\n         offset=\"0.8125\"\n         stop-color=\"rgb(30.532837%, 74.569702%, 39.89563%)\"\n         stop-opacity=\"1\"\n         id=\"stop3639\" />\n      <stop\n         offset=\"0.820312\"\n         stop-color=\"rgb(30.461121%, 74.330139%, 39.808655%)\"\n         stop-opacity=\"1\"\n         id=\"stop3640\" />\n      <stop\n         offset=\"0.828125\"\n         stop-color=\"rgb(30.39093%, 74.08905%, 39.72168%)\"\n         stop-opacity=\"1\"\n         id=\"stop3641\" />\n      <stop\n         offset=\"0.835938\"\n         stop-color=\"rgb(30.32074%, 73.849487%, 39.63623%)\"\n         stop-opacity=\"1\"\n         id=\"stop3642\" />\n      <stop\n         offset=\"0.84375\"\n         stop-color=\"rgb(30.250549%, 73.609924%, 39.549255%)\"\n         stop-opacity=\"1\"\n         id=\"stop3643\" />\n      <stop\n         offset=\"0.851562\"\n         stop-color=\"rgb(30.180359%, 73.368835%, 39.46228%)\"\n         stop-opacity=\"1\"\n         id=\"stop3644\" />\n      <stop\n         offset=\"0.859375\"\n         stop-color=\"rgb(30.108643%, 73.129272%, 39.376831%)\"\n         stop-opacity=\"1\"\n         id=\"stop3645\" />\n      <stop\n         offset=\"0.867188\"\n         stop-color=\"rgb(30.038452%, 72.888184%, 39.289856%)\"\n         stop-opacity=\"1\"\n         id=\"stop3646\" />\n      <stop\n         offset=\"0.875\"\n         stop-color=\"rgb(29.968262%, 72.648621%, 39.202881%)\"\n         stop-opacity=\"1\"\n         id=\"stop3647\" />\n      <stop\n         offset=\"0.882812\"\n         stop-color=\"rgb(29.898071%, 72.407532%, 39.117432%)\"\n         stop-opacity=\"1\"\n         id=\"stop3648\" />\n      <stop\n         offset=\"0.890625\"\n         stop-color=\"rgb(29.827881%, 72.167969%, 39.030457%)\"\n         stop-opacity=\"1\"\n         id=\"stop3649\" />\n      <stop\n         offset=\"0.898437\"\n         stop-color=\"rgb(29.75769%, 71.928406%, 38.943481%)\"\n         stop-opacity=\"1\"\n         id=\"stop3650\" />\n      <stop\n         offset=\"0.90625\"\n         stop-color=\"rgb(29.685974%, 71.687317%, 38.858032%)\"\n         stop-opacity=\"1\"\n         id=\"stop3651\" />\n      <stop\n         offset=\"0.914062\"\n         stop-color=\"rgb(29.615784%, 71.447754%, 38.771057%)\"\n         stop-opacity=\"1\"\n         id=\"stop3652\" />\n      <stop\n         offset=\"0.921875\"\n         stop-color=\"rgb(29.545593%, 71.206665%, 38.684082%)\"\n         stop-opacity=\"1\"\n         id=\"stop3653\" />\n      <stop\n         offset=\"0.929688\"\n         stop-color=\"rgb(29.475403%, 70.967102%, 38.598633%)\"\n         stop-opacity=\"1\"\n         id=\"stop3654\" />\n      <stop\n         offset=\"0.9375\"\n         stop-color=\"rgb(29.405212%, 70.726013%, 38.511658%)\"\n         stop-opacity=\"1\"\n         id=\"stop3655\" />\n      <stop\n         offset=\"0.945312\"\n         stop-color=\"rgb(29.335022%, 70.48645%, 38.424683%)\"\n         stop-opacity=\"1\"\n         id=\"stop3656\" />\n      <stop\n         offset=\"0.953125\"\n         stop-color=\"rgb(29.263306%, 70.246887%, 38.339233%)\"\n         stop-opacity=\"1\"\n         id=\"stop3657\" />\n      <stop\n         offset=\"0.960937\"\n         stop-color=\"rgb(29.193115%, 70.005798%, 38.252258%)\"\n         stop-opacity=\"1\"\n         id=\"stop3658\" />\n      <stop\n         offset=\"0.96875\"\n         stop-color=\"rgb(29.122925%, 69.766235%, 38.165283%)\"\n         stop-opacity=\"1\"\n         id=\"stop3659\" />\n      <stop\n         offset=\"1\"\n         stop-color=\"rgb(29.052734%, 69.528198%, 38.079834%)\"\n         stop-opacity=\"1\"\n         id=\"stop3660\" />\n    </linearGradient>\n  </defs>\n  <g\n     id=\"layer1\">\n    <g\n       clip-path=\"url(#clip-84)\"\n       id=\"g7413\"\n       transform=\"matrix(0.0243627,0,0,0.02142893,-44.062738,-6.0377812)\">\n      <g\n         clip-path=\"url(#clip-85)\"\n         id=\"g7412\">\n        <g\n           clip-path=\"url(#clip-86)\"\n           id=\"g7411\">\n          <path\n             fill-rule=\"nonzero\"\n             fill=\"url(#linear-pattern-27)\"\n             d=\"m 2236.1172,471.93359 -246.1719,-193.55078 -193.5508,246.16797 246.168,193.55078 z m 0,0\"\n             id=\"path7411\"\n             style=\"fill:url(#linear-pattern-27)\" />\n        </g>\n      </g>\n    </g>\n    <path\n       fill-rule=\"nonzero\"\n       fill=\"#ffffff\"\n       fill-opacity=\"1\"\n       d=\"m 4.115807,3.2977608 c 0.310839,0.06449 0.421183,0.384036 0.415524,0.850855 l -0.169889,0.332408 c 0.248595,0.532216 0.51751,0.816982 0.802369,0.917519 l 0.235992,-0.361572 c 0.259525,0.03188 0.46851,0.169736 0.556734,0.560835 -0.188665,1.750623 -3.108521,-0.879476 -1.84073,-2.300045\"\n       id=\"path7429\"\n       style=\"stroke-width:0.0390737\" />\n    <path\n       fill-rule=\"nonzero\"\n       fill=\"#ffffff\"\n       fill-opacity=\"1\"\n       d=\"m 5.009271,6.3769738 c -0.270961,0 -0.526134,-0.06711 -0.749951,-0.184348 L 3.377897,6.4045148 3.606403,5.5562868 C 3.483396,5.3339448 3.412796,5.0794528 3.412796,4.8086638 c 0,-0.866213 0.714706,-1.568423 1.596475,-1.568423 0.881652,0 1.596703,0.70221 1.596703,1.568423 0,0.8661 -0.715051,1.56831 -1.596703,1.56831 z m 0.0034,-3.448101 c -1.055126,0 -1.910462,0.840358 -1.910462,1.876981 0,0.324295 0.08433,0.628808 0.231715,0.894876 L 3.059987,6.7158828 4.11511,6.4622918 c 0.267759,0.140285 0.573046,0.220543 0.897561,0.220543 1.055466,0 1.910801,-0.840359 1.910801,-1.876981 0,-1.036623 -0.855335,-1.876981 -1.910801,-1.876981\"\n       id=\"path7428\"\n       style=\"stroke-width:0.0290335\" />\n  </g>\n</svg>",
+            "tokens": []
+        },
+        {
+            "id": "svg-1798074500476",
+            "type": "svg",
+            "name": "unicorn_plain",
+            "x": 52,
+            "y": 24.5,
+            "width": 48.5,
+            "height": 42,
+            "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"626.000000pt\" height=\"626.000000pt\" viewBox=\"0 0 626.000000 626.000000\" preserveAspectRatio=\"xMidYMid meet\">\n\n<g transform=\"translate(0.000000,626.000000) scale(0.100000,-0.100000)\" fill=\"#1e3a8a\" stroke=\"none\">\n<path d=\"M5393 5508 c-48 -45 -270 -304 -342 -400 l-42 -56 -59 36 c-52 32\n-62 43 -76 87 -45 135 -122 255 -164 255 -39 0 -77 -81 -87 -186 l-6 -61 -91\n-6 c-96 -7 -147 -18 -208 -44 -35 -15 -39 -14 -60 1 -176 128 -227 134 -246\n26 l-8 -45 -59 -6 c-243 -24 -452 -174 -641 -461 -35 -54 -93 -143 -129 -197\n-162 -248 -271 -304 -389 -202 -18 15 -18 15 -11 -19 31 -142 139 -250 252\n-250 24 0 43 -2 43 -5 0 -3 -20 -45 -45 -93 -57 -109 -75 -175 -75 -280 0 -96\n22 -169 75 -249 19 -29 35 -56 35 -60 0 -5 -38 -6 -84 -4 -101 4 -233 -12\n-319 -39 l-62 -20 -49 58 c-360 417 -864 543 -1301 325 -101 -51 -180 -110\n-265 -199 -126 -132 -208 -285 -246 -460 -20 -94 -23 -292 -5 -379 37 -180\n131 -390 272 -605 111 -171 143 -239 147 -321 3 -51 -1 -77 -18 -117 -43 -99\n-164 -184 -282 -198 -90 -10 -143 2 -190 44 l-40 36 16 -39 c58 -139 216 -257\n401 -301 104 -24 285 -15 384 20 228 80 423 251 533 469 60 121 80 209 80 357\n1 187 -24 284 -142 550 -38 85 -77 184 -86 220 -20 79 -15 168 14 233 64 145\n288 249 470 217 112 -19 112 -21 42 -98 -103 -112 -159 -248 -181 -442 -20\n-175 -2 -289 89 -550 56 -162 57 -167 57 -275 -1 -98 -6 -130 -47 -290 -60\n-235 -72 -318 -65 -473 5 -128 21 -198 53 -233 26 -28 102 -50 199 -56 98 -6\n153 4 169 29 7 11 5 43 -7 105 -10 48 -17 111 -17 140 0 78 25 192 61 278 30\n73 117 215 172 280 l26 30 48 -46 c26 -26 118 -106 203 -179 217 -185 320\n-288 360 -361 57 -101 59 -102 156 -96 68 4 98 11 157 39 77 37 137 82 137\n103 0 7 -58 74 -128 148 -182 191 -279 326 -335 464 -26 64 -53 170 -46 177 2\n2 49 9 104 16 190 22 416 82 582 155 31 14 57 24 58 23 1 -2 35 -46 76 -98\n105 -132 154 -201 189 -260 l31 -52 -27 -21 c-82 -64 -87 -268 -8 -403 39 -69\n60 -66 156 24 27 25 50 43 51 41 2 -2 20 -56 41 -120 61 -189 72 -199 209\n-199 121 0 227 33 261 81 18 26 21 17 -92 249 -44 91 -88 188 -97 215 l-17 51\n48 64 c58 76 93 152 101 220 12 103 -58 253 -223 474 l-94 127 10 113 c25 266\n-31 567 -167 894 -30 73 -53 136 -50 138 3 3 63 -13 133 -35 242 -76 336 -95\n469 -96 109 0 125 2 176 26 111 52 179 146 187 260 7 96 -15 156 -104 288 -75\n113 -137 228 -129 241 2 4 27 10 54 13 101 12 190 79 234 176 30 68 29 189 -2\n258 -12 28 -32 60 -43 70 -21 18 -21 18 -9 -4 26 -50 5 -125 -43 -157 -43 -27\n-91 -21 -135 19 -38 35 -121 178 -121 209 0 9 17 51 39 94 62 124 207 461 230\n536 11 37 18 72 15 77 -12 20 -47 7 -91 -33z m77 10 c0 -6 -9 -31 -21 -55 -16\n-34 -28 -45 -57 -53 -79 -22 -80 -13 -5 62 55 56 83 71 83 46z m-723 -135 c30\n-33 100 -173 109 -222 6 -27 4 -33 -7 -28 -14 5 -140 34 -188 44 -23 4 -23 6\n-17 70 9 86 41 163 68 163 5 0 21 -12 35 -27z m673 5 c0 -25 -43 -99 -71 -122\n-32 -27 -133 -46 -150 -29 -7 7 6 30 39 69 64 77 70 82 117 87 22 2 46 4 53 5\n6 1 12 -3 12 -10z m-66 -170 c-29 -92 -99 -138 -221 -146 -91 -6 -92 0 -17 88\nl55 65 52 -3 c29 -1 66 2 82 7 49 15 57 14 49 -11z m-1204 -36 c66 -38 211\n-187 255 -262 20 -36 53 -99 72 -140 29 -63 33 -69 29 -38 l-5 38 42 -21 c85\n-44 136 -86 302 -255 144 -146 180 -176 235 -202 36 -17 81 -33 100 -37 33 -7\n38 -13 86 -114 29 -58 82 -146 118 -196 36 -49 66 -93 66 -97 0 -4 -11 -8 -25\n-8 -50 0 -91 -81 -49 -97 16 -6 21 -2 60 52 42 58 41 -85 -2 -172 -62 -129\n-229 -199 -352 -147 -72 29 -140 113 -120 148 12 21 5 31 -17 23 -27 -11 -18\n-69 17 -115 18 -23 36 -42 40 -42 4 0 8 -4 8 -9 0 -19 -421 104 -556 164 -72\n32 -132 90 -166 160 l-30 60 6 -49 c11 -92 60 -151 176 -213 62 -34 63 -36\n146 -282 104 -308 151 -609 127 -809 l-6 -54 -90 94 c-49 51 -85 86 -80 78 6\n-8 53 -73 105 -145 146 -201 296 -428 331 -502 46 -100 49 -181 10 -265 -17\n-35 -51 -91 -77 -125 -51 -67 -210 -221 -252 -243 -23 -13 -27 -11 -75 36 -49\n48 -99 132 -99 165 0 10 29 37 72 66 124 83 166 164 117 227 -11 14 -99 78\n-196 142 -228 151 -357 274 -422 404 -36 72 -42 79 -36 45 13 -70 62 -160 130\n-233 36 -38 65 -74 65 -79 0 -27 -288 -147 -463 -193 -204 -52 -464 -79 -631\n-65 -76 6 -86 9 -80 23 4 10 25 67 45 127 47 137 69 261 68 379 l-2 91 -9\n-100 c-22 -252 -113 -487 -274 -710 -36 -49 -96 -133 -134 -185 -37 -52 -85\n-128 -104 -168 -41 -80 -76 -204 -76 -266 0 -72 -7 -83 -56 -90 -64 -8 -179\n10 -242 39 l-55 25 7 90 c8 93 30 200 90 426 63 238 59 311 -34 565 -65 180\n-84 289 -77 439 7 132 24 206 72 305 75 155 214 274 392 336 83 29 231 49 357\n49 104 0 109 -1 145 -29 20 -16 80 -53 133 -82 130 -73 181 -110 217 -160 73\n-99 44 -193 -78 -256 -34 -18 -77 -33 -94 -33 -64 -1 0 -20 96 -29 225 -22\n395 35 527 176 115 122 167 276 157 462 -6 122 -28 209 -97 395 -86 234 -95\n276 -95 476 0 165 2 179 28 255 31 89 98 213 133 246 l22 21 28 -51 c42 -78\n46 -61 8 34 -55 136 -84 251 -93 367 -15 184 -1 202 109 140z m668 -65 c168\n-58 283 -164 375 -344 32 -62 69 -126 84 -144 35 -41 103 -72 140 -64 27 6 27\n6 9 -9 -11 -9 -37 -16 -58 -16 -57 0 -117 61 -207 212 -134 222 -273 332 -453\n360 -99 15 -190 0 -282 -47 l-67 -35 -29 33 -29 32 28 12 c117 50 360 55 489\n10z m-102 -28 c157 -28 301 -142 408 -324 80 -137 124 -192 174 -222 80 -47\n163 -17 209 76 16 33 18 34 21 13 6 -38 -39 -114 -86 -147 -34 -23 -54 -30\n-90 -29 -92 1 -163 63 -284 244 -123 185 -229 270 -383 305 -71 17 -140 11\n-224 -19 -56 -20 -58 -20 -71 5 -9 17 -8 23 7 35 36 29 76 46 137 59 77 17\n108 18 182 4z m574 -4 c0 -15 -49 -112 -63 -123 -9 -8 -33 -18 -54 -23 -37 -8\n-40 -6 -90 44 -29 28 -53 56 -53 62 0 6 33 10 83 11 49 1 98 7 122 17 43 17\n55 20 55 12z m-1280 -40 c0 -30 -3 -35 -23 -35 -47 0 -183 -41 -255 -76 -71\n-35 -192 -124 -244 -180 -27 -30 -151 -204 -267 -374 -35 -52 -82 -114 -105\n-138 -63 -67 -146 -102 -197 -84 -23 9 -23 10 11 17 107 23 171 89 337 348\n184 286 311 416 489 499 82 38 146 56 207 57 l47 1 0 -35z m740 -80 c116 -46\n188 -113 297 -276 131 -195 197 -249 304 -249 82 0 126 29 167 110 l33 65 -4\n-56 c-6 -101 -76 -199 -170 -239 -41 -18 -65 -21 -131 -18 -132 5 -168 28\n-377 238 -156 157 -185 182 -255 217 -43 22 -89 42 -101 45 -14 4 -33 30 -57\n77 l-35 71 36 15 c84 35 204 35 293 0z m-721 -31 c6 -31 9 -60 6 -64 -2 -4\n-40 -10 -84 -13 -158 -12 -302 -67 -445 -171 -43 -31 -80 -55 -83 -53 -7 7 90\n120 139 161 122 105 313 193 424 195 30 1 32 -1 43 -55z m1181 -17 c0 -7 -6\n-22 -14 -32 -12 -16 -16 -17 -30 -6 -22 18 -20 30 7 41 31 12 37 12 37 -3z\nm-1160 -86 c15 -29 12 -38 -14 -45 -41 -10 -170 -102 -235 -168 -46 -46 -74\n-87 -106 -153 -51 -105 -65 -166 -65 -277 0 -144 44 -260 190 -503 157 -260\n205 -395 198 -558 -2 -78 -8 -102 -35 -159 -30 -64 -114 -168 -136 -168 -6 0\n-3 8 6 18 51 56 77 181 57 277 -27 132 -98 245 -270 430 -136 146 -194 219\n-234 294 -95 182 -96 367 -2 556 97 196 328 387 546 452 93 27 87 27 100 4z\nm25 -71 c5 -15 -6 -34 -39 -73 -94 -106 -162 -287 -173 -457 -10 -167 22 -335\n112 -578 77 -210 102 -335 90 -452 -8 -80 -25 -94 -25 -22 0 119 -59 276 -179\n475 -103 171 -176 323 -195 407 -31 129 -14 283 42 395 30 61 48 84 115 154\n46 47 218 171 238 171 4 0 11 -9 14 -20z m-346 -13 c-14 -12 -54 -42 -89 -67\n-77 -55 -184 -169 -229 -243 -107 -179 -125 -374 -52 -563 36 -93 80 -158 193\n-282 210 -233 260 -299 310 -410 34 -75 47 -183 29 -247 -27 -101 -114 -187\n-226 -225 -75 -25 -181 -38 -171 -22 4 7 17 12 29 12 33 0 138 53 182 91 50\n44 75 100 75 170 0 108 -64 195 -275 369 -201 166 -279 260 -343 412 -24 57\n-27 75 -27 198 0 115 3 146 23 205 50 150 119 260 242 389 96 100 179 163 271\n206 77 35 93 37 58 7z m-601 -569 c-12 -35 -26 -66 -32 -70 -23 -16 -140 -8\n-183 12 -24 10 -43 20 -43 22 0 2 30 3 68 3 54 0 75 5 112 26 25 15 54 36 64\n48 32 35 36 24 14 -41z m-100 -96 l73 3 -7 -30 c-10 -46 -13 -48 -66 -42 -55\n7 -128 45 -153 79 -24 35 -18 37 33 11 40 -21 58 -24 120 -21z m66 -226 c5\n-31 2 -56 -11 -87 -14 -34 -18 -71 -18 -159 0 -112 1 -117 34 -178 48 -88 120\n-149 274 -229 144 -75 215 -133 246 -203 39 -85 26 -143 -48 -215 -46 -43 -50\n-42 -22 7 28 49 35 94 21 144 -24 84 -89 139 -314 265 -93 52 -190 150 -230\n231 -42 85 -52 169 -32 264 15 77 69 204 85 204 5 0 12 -20 15 -44z m45 -159\nc42 -120 151 -250 341 -401 174 -140 239 -218 261 -316 12 -54 -7 -106 -59\n-163 -44 -47 -139 -104 -152 -90 -3 3 2 8 10 11 8 3 38 28 66 56 62 62 73 101\n49 183 -26 88 -105 160 -274 248 -215 113 -291 204 -299 364 -5 79 14 189 29\n174 5 -5 17 -34 28 -66z m-1214 -46 c141 -35 273 -98 396 -190 57 -43 249\n-229 249 -242 0 -4 -8 -9 -17 -11 -12 -2 -38 18 -72 54 -100 109 -282 212\n-445 253 -318 80 -628 3 -841 -210 -93 -92 -139 -173 -181 -310 -22 -75 -27\n-110 -28 -215 -2 -230 48 -378 250 -750 99 -183 128 -270 122 -375 -3 -64 -11\n-95 -36 -149 -79 -169 -289 -289 -450 -258 -32 6 -75 18 -97 28 l-40 18 90 6\nc109 8 182 37 253 104 97 91 130 198 97 311 -22 78 -51 132 -153 295 -200 319\n-262 499 -262 758 0 148 21 253 74 366 129 279 406 487 714 536 88 14 285 4\n377 -19z m65 -147 c118 -27 261 -90 359 -156 59 -41 161 -137 161 -153 0 -6\n-11 -17 -25 -23 -21 -10 -31 -6 -84 29 -127 85 -261 122 -436 123 -95 0 -137\n-5 -200 -23 -350 -98 -485 -423 -331 -796 13 -33 63 -139 110 -235 105 -213\n139 -300 162 -410 61 -302 -99 -567 -402 -666 -79 -26 -103 -29 -214 -29 -104\n0 -136 4 -190 23 -101 35 -106 43 -20 36 140 -12 259 35 371 146 106 106 145\n216 126 360 -12 89 -51 184 -161 385 -158 288 -208 444 -209 655 0 73 6 140\n17 183 33 138 122 287 224 377 185 163 486 234 742 174z m180 -224 c113 -32\n276 -118 257 -136 -3 -4 -37 3 -74 14 -107 33 -161 36 -254 17 -181 -36 -306\n-143 -345 -295 -29 -113 -6 -214 104 -455 186 -408 175 -703 -36 -980 -117\n-154 -292 -276 -462 -321 -119 -31 -352 -20 -406 21 -17 12 -14 13 21 5 62\n-15 199 -12 278 6 40 9 110 34 157 56 157 75 284 233 320 400 19 83 8 234 -25\n343 -14 50 -77 196 -140 325 -62 129 -125 272 -139 318 -113 360 68 644 449\n706 59 9 221 -4 295 -24z m2139 -1217 c25 -21 106 -79 181 -129 150 -101 173\n-126 150 -170 -15 -28 -104 -104 -153 -130 -27 -14 -28 -14 -45 17 -55 101\n-122 204 -193 296 -44 58 -79 106 -77 108 11 10 75 45 82 45 5 0 30 -17 55\n-37z m-1088 -220 l126 -6 17 -76 c33 -155 110 -293 257 -460 l83 -94 -35 -28\nc-41 -34 -138 -75 -199 -84 l-45 -6 -115 113 c-63 62 -188 178 -277 257 -90\n79 -163 148 -163 155 0 6 22 43 48 83 27 40 60 93 73 118 24 46 25 47 64 41\n22 -4 97 -9 166 -13z m1229 -297 c0 -30 64 -137 105 -175 25 -23 45 -45 44\n-49 0 -7 -132 -115 -147 -120 -4 -1 -21 24 -36 55 -30 62 -44 160 -32 226 11\n58 66 111 66 63z m493 -163 c46 -127 46 -128 26 -149 -40 -43 -180 -94 -256\n-94 -29 0 -35 5 -57 48 -43 87 -44 83 36 145 40 31 100 83 133 116 33 34 62\n61 66 61 4 0 27 -57 52 -127z m94 -250 c18 -42 29 -81 26 -86 -14 -23 -101\n-50 -179 -55 -114 -7 -129 -1 -159 58 -14 27 -25 52 -25 55 0 3 14 5 32 5 54\n0 181 40 223 70 22 15 42 29 45 29 3 1 20 -34 37 -76z m-1253 -20 c64 -76 64\n-72 -24 -118 -43 -22 -168 -55 -208 -55 -12 0 -35 22 -61 59 l-41 60 55 11\nc63 13 164 61 190 90 10 11 21 20 25 20 4 0 33 -30 64 -67z m-1481 -144 c40\n-13 88 -19 148 -19 l89 0 0 -27 c0 -16 6 -54 14 -86 9 -40 10 -59 3 -64 -36\n-22 -271 10 -296 41 -10 12 -36 100 -45 155 -5 29 -4 32 12 26 9 -4 43 -16 75\n-26z\" />\n<path d=\"M4123 4987 c7 -71 48 -209 84 -282 39 -76 41 -78 75 -54 16 12 51 30\n76 40 42 16 47 21 46 47 -3 60 -155 260 -226 298 -54 28 -62 21 -55 -49z m100\n-16 c34 -33 83 -95 109 -138 59 -98 65 -113 44 -113 -9 0 -39 -11 -66 -25 -27\n-14 -52 -25 -54 -25 -19 0 -107 233 -120 318 -9 60 11 56 87 -17z\" />\n<path d=\"M4381 4263 c43 -116 175 -196 271 -164 40 13 98 71 123 121 l17 35\n-43 -41 c-56 -54 -98 -74 -149 -74 -59 0 -106 25 -172 92 -46 47 -55 53 -47\n31z\" />\n<path d=\"M5164 3795 c-40 -40 -29 -69 18 -44 16 9 26 7 49 -10 15 -12 33 -21\n39 -21 31 0 -14 76 -53 89 -24 9 -32 7 -53 -14z\" />\n</g>\n</svg>",
+            "tokens": []
+        },
+        {
+            "id": "t-1798104726268",
+            "type": "text",
+            "x": 70,
+            "y": 66,
+            "content": "83318 52700",
+            "fontSize": 7,
+            "color": "#176911",
+            "align": "left"
+        },
+        {
+            "id": "t-1798104874046",
+            "type": "text",
+            "x": 6,
+            "y": 66,
+            "content": "For customized labels & stickers",
+            "fontSize": 7,
+            "color": "#5c260f",
+            "align": "left"
+        }
+    ],
     "svg_file": "template.svg",
     "preview_file": "preview.svg",
-    "updated_at": "2026-12-19T18:01:13+00:00"
+    "updated_at": "2026-12-24T12:19:44+00:00"
 }

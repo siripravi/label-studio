@@ -1,24 +1,404 @@
 [
     {
-        "id": 3,
-        "title": "Photo clip test with student info --1",
-        "type": "design_template",
-        "variant_name": null,
-        "default_layout_format": "horizontal",
-        "manifest_url": "/exports/templates/3/manifest.json",
-        "svg_url": "/exports/templates/3/template.svg",
-        "preview_url": "/exports/templates/3/preview.svg",
-        "updated_at": "2026-12-18T06:04:12+00:00"
-    },
-     {
         "id": 1,
-        "title": "Student Book Labels",
-        "type": "design_template",
-        "variant_name": null,
-        "default_layout_format": "horizontal",
+        "name": "Template Test  001",
+        "sides": "one-sided",
+        "dimensions": {
+            "width_mm": 99.1,
+            "height_mm": 67.7
+        },
+        "tokens": [
+            "globals.primary",
+            "globals.secondary",
+            "student_photo",
+            "student_name",
+            "class_grade",
+            "blood_group"
+        ],
+        "token_config": {
+            "globals.primary": {
+                "scope": "system",
+                "type": "color",
+                "label": "globals primary",
+                "default": ""
+            },
+            "globals.secondary": {
+                "scope": "system",
+                "type": "color",
+                "label": "globals secondary",
+                "default": ""
+            },
+            "student_photo": {
+                "scope": "row",
+                "type": "image",
+                "label": "student photo",
+                "default": ""
+            },
+            "student_name": {
+                "scope": "row",
+                "type": "text",
+                "label": "student name",
+                "default": ""
+            },
+            "class_grade": {
+                "scope": "row",
+                "type": "text",
+                "label": "class grade",
+                "default": ""
+            },
+            "blood_group": {
+                "scope": "row",
+                "type": "text",
+                "label": "blood group",
+                "default": ""
+            }
+        },
+        "theme_ids": [
+            "default",
+            "teal",
+            "cobalt"
+        ],
+        "themes": [
+            {
+                "id": "default",
+                "name": "Default Slate",
+                "globals": {
+                    "primary": "#1e3a8a",
+                    "secondary": "#2563eb",
+                    "accent": "#0ea5e9",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#64748b"
+                }
+            },
+            {
+                "id": "teal",
+                "name": "Teal Campus",
+                "globals": {
+                    "primary": "#0f766e",
+                    "secondary": "#14b8a6",
+                    "accent": "#0d9488",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#475569"
+                }
+            },
+            {
+                "id": "cobalt",
+                "name": "Cobalt Academic",
+                "globals": {
+                    "primary": "#1e40af",
+                    "secondary": "#3b82f6",
+                    "accent": "#f59e0b",
+                    "text_dark": "#111827",
+                    "text_muted": "#64748b"
+                }
+            }
+        ],
         "manifest_url": "/exports/templates/1/manifest.json",
         "svg_url": "/exports/templates/1/template.svg",
         "preview_url": "/exports/templates/1/preview.svg",
-        "updated_at": "2026-12-18T06:04:12+00:00"
+        "updated_at": "2026-12-25T00:28:55+00:00"
+    },
+    {
+        "id": 3,
+        "name": "CR80 Badge",
+        "sides": "one-sided",
+        "dimensions": {
+            "width_mm": 99.1,
+            "height_mm": 67.7
+        },
+        "tokens": [
+            "font_heading",
+            "school_name",
+            "student_photo",
+            "font_body",
+            "student_name",
+            "class_name",
+            "subject_name",
+            "roll_no",
+            "font_secondary"
+        ],
+        "token_config": {
+            "font_heading": {
+                "scope": "system",
+                "type": "font",
+                "label": "font heading",
+                "default": "'Lato', sans-serif"
+            },
+            "school_name": {
+                "scope": "row",
+                "type": "text",
+                "label": "school name",
+                "default": ""
+            },
+            "student_photo": {
+                "scope": "batch",
+                "type": "image",
+                "label": "student photo",
+                "default": ""
+            },
+            "font_body": {
+                "scope": "system",
+                "type": "font",
+                "label": "font body",
+                "default": "'Lato', sans-serif"
+            },
+            "student_name": {
+                "scope": "batch",
+                "type": "text",
+                "label": "student name",
+                "default": ""
+            },
+            "class_name": {
+                "scope": "batch",
+                "type": "text",
+                "label": "class name",
+                "default": ""
+            },
+            "subject_name": {
+                "scope": "row",
+                "type": "text",
+                "label": "subject name",
+                "default": ""
+            },
+            "roll_no": {
+                "scope": "batch",
+                "type": "text",
+                "label": "roll no",
+                "default": ""
+            },
+            "font_secondary": {
+                "scope": "system",
+                "type": "font",
+                "label": "font secondary",
+                "default": "'Lato', sans-serif"
+            }
+        },
+        "theme_ids": [
+            "default",
+            "teal",
+            "cobalt"
+        ],
+        "themes": [
+            {
+                "id": "default",
+                "name": "Default Slate",
+                "globals": {
+                    "primary": "#1e3a8a",
+                    "secondary": "#2563eb",
+                    "accent": "#0ea5e9",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#64748b"
+                }
+            },
+            {
+                "id": "teal",
+                "name": "Teal Campus",
+                "globals": {
+                    "primary": "#0f766e",
+                    "secondary": "#14b8a6",
+                    "accent": "#0d9488",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#475569"
+                }
+            },
+            {
+                "id": "cobalt",
+                "name": "Cobalt Academic",
+                "globals": {
+                    "primary": "#1e40af",
+                    "secondary": "#3b82f6",
+                    "accent": "#f59e0b",
+                    "text_dark": "#111827",
+                    "text_muted": "#64748b"
+                }
+            }
+        ],
+        "manifest_url": "/exports/templates/3/manifest.json",
+        "svg_url": "/exports/templates/3/template.svg",
+        "preview_url": "/exports/templates/3/preview.svg",
+        "updated_at": "2026-12-24T12:19:44+00:00"
+    },
+    {
+        "id": 4,
+        "name": "Template Test Single Straight Text 001",
+        "sides": "one-sided",
+        "dimensions": {
+            "width_mm": 99.1,
+            "height_mm": 67.7
+        },
+        "tokens": [
+            "full_name"
+        ],
+        "token_config": {
+            "full_name": {
+                "scope": "batch",
+                "type": "text",
+                "label": "full name",
+                "default": ""
+            }
+        },
+        "theme_ids": [
+            "default",
+            "teal",
+            "cobalt"
+        ],
+        "themes": [
+            {
+                "id": "default",
+                "name": "Default Slate",
+                "globals": {
+                    "primary": "#1e3a8a",
+                    "secondary": "#2563eb",
+                    "accent": "#0ea5e9",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#64748b"
+                }
+            },
+            {
+                "id": "teal",
+                "name": "Teal Campus",
+                "globals": {
+                    "primary": "#0f766e",
+                    "secondary": "#14b8a6",
+                    "accent": "#0d9488",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#475569"
+                }
+            },
+            {
+                "id": "cobalt",
+                "name": "Cobalt Academic",
+                "globals": {
+                    "primary": "#1e40af",
+                    "secondary": "#3b82f6",
+                    "accent": "#f59e0b",
+                    "text_dark": "#111827",
+                    "text_muted": "#64748b"
+                }
+            }
+        ],
+        "manifest_url": "/exports/templates/4/manifest.json",
+        "svg_url": "/exports/templates/4/template.svg",
+        "preview_url": "/exports/templates/4/preview.svg",
+        "updated_at": "2026-12-25T00:35:52+00:00"
+    },
+    {
+        "id": 5,
+        "name": "Circular Text Demo 001",
+        "sides": "one-sided",
+        "dimensions": {
+            "width_mm": 99.1,
+            "height_mm": 67.7
+        },
+        "tokens": [
+            "organization"
+        ],
+        "token_config": {
+            "organization": {
+                "scope": "row",
+                "type": "text",
+                "label": "organization",
+                "default": ""
+            }
+        },
+        "theme_ids": [
+            "default",
+            "teal",
+            "cobalt"
+        ],
+        "themes": [
+            {
+                "id": "default",
+                "name": "Default Slate",
+                "globals": {
+                    "primary": "#1e3a8a",
+                    "secondary": "#2563eb",
+                    "accent": "#0ea5e9",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#64748b"
+                }
+            },
+            {
+                "id": "teal",
+                "name": "Teal Campus",
+                "globals": {
+                    "primary": "#0f766e",
+                    "secondary": "#14b8a6",
+                    "accent": "#0d9488",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#475569"
+                }
+            },
+            {
+                "id": "cobalt",
+                "name": "Cobalt Academic",
+                "globals": {
+                    "primary": "#1e40af",
+                    "secondary": "#3b82f6",
+                    "accent": "#f59e0b",
+                    "text_dark": "#111827",
+                    "text_muted": "#64748b"
+                }
+            }
+        ],
+        "manifest_url": "/exports/templates/5/manifest.json",
+        "svg_url": "/exports/templates/5/template.svg",
+        "preview_url": "/exports/templates/5/preview.svg",
+        "updated_at": "2026-12-25T00:51:15+00:00"
+    },
+    {
+        "id": 6,
+        "name": "CR80 Badge",
+        "sides": "one-sided",
+        "dimensions": {
+            "width_mm": 99.1,
+            "height_mm": 67.7
+        },
+        "tokens": [],
+        "token_config": [],
+        "theme_ids": [
+            "default",
+            "teal",
+            "cobalt"
+        ],
+        "themes": [
+            {
+                "id": "default",
+                "name": "Default Slate",
+                "globals": {
+                    "primary": "#1e3a8a",
+                    "secondary": "#2563eb",
+                    "accent": "#0ea5e9",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#64748b"
+                }
+            },
+            {
+                "id": "teal",
+                "name": "Teal Campus",
+                "globals": {
+                    "primary": "#0f766e",
+                    "secondary": "#14b8a6",
+                    "accent": "#0d9488",
+                    "text_dark": "#0f172a",
+                    "text_muted": "#475569"
+                }
+            },
+            {
+                "id": "cobalt",
+                "name": "Cobalt Academic",
+                "globals": {
+                    "primary": "#1e40af",
+                    "secondary": "#3b82f6",
+                    "accent": "#f59e0b",
+                    "text_dark": "#111827",
+                    "text_muted": "#64748b"
+                }
+            }
+        ],
+        "manifest_url": "/exports/templates/6/manifest.json",
+        "svg_url": "/exports/templates/6/template.svg",
+        "preview_url": "/exports/templates/6/preview.svg",
+        "updated_at": "2026-12-25T02:50:07+00:00"
     }
 ]

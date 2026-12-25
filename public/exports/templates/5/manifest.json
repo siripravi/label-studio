@@ -1,0 +1,99 @@
+{
+    "id": 5,
+    "name": "Circular Text Demo 001",
+    "sides": "one-sided",
+    "dimensions": {
+        "width_mm": 99.1,
+        "height_mm": 67.7
+    },
+    "tokens": [
+        "organization"
+    ],
+    "token_config": {
+        "organization": {
+            "scope": "row",
+            "type": "text",
+            "label": "organization",
+            "default": ""
+        }
+    },
+    "themes": [
+        {
+            "id": "default",
+            "name": "Default Slate",
+            "globals": {
+                "primary": "#1e3a8a",
+                "secondary": "#2563eb",
+                "accent": "#0ea5e9",
+                "text_dark": "#0f172a",
+                "text_muted": "#64748b"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "teal",
+            "name": "Teal Campus",
+            "globals": {
+                "primary": "#0f766e",
+                "secondary": "#14b8a6",
+                "accent": "#0d9488",
+                "text_dark": "#0f172a",
+                "text_muted": "#475569"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "cobalt",
+            "name": "Cobalt Academic",
+            "globals": {
+                "primary": "#1e40af",
+                "secondary": "#3b82f6",
+                "accent": "#f59e0b",
+                "text_dark": "#111827",
+                "text_muted": "#64748b"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        }
+    ],
+    "layer_count": 2,
+    "layers": [
+        {
+            "id": "svg-1798159843305",
+            "type": "svg",
+            "name": "cir_test_001",
+            "x": 0,
+            "y": 0,
+            "width": 99.1,
+            "height": 67.7,
+            "svgContent": "<svg\n   width=\"90mm\"\n   height=\"67mm\"\n   viewBox=\"0 0 90 67\"\n   version=\"1.1\"\n   id=\"svg1\"\n   xmlns=\"http://www.w3.org/2000/svg\"\n   xmlns:svg=\"http://www.w3.org/2000/svg\">\n  <defs\n     id=\"defs1\" />\n  <g\n     id=\"layer1\">\n    <circle\n       style=\"opacity:0.472509;fill:#800080;stroke-width:2.024;stroke-linecap:round;stroke-linejoin:bevel;stroke-miterlimit:2.3;stroke-dasharray:6.072, 2.024;paint-order:stroke fill markers\"\n       id=\"path1\"\n       cx=\"47.66169\"\n       cy=\"34.350239\"\n       r=\"21.137516\" />\n    <path\n       style=\"opacity:0.728601;fill:#ff0000;fill-rule:evenodd;stroke:#0e0e0d;stroke-width:0;stroke-linecap:round;stroke-linejoin:bevel;paint-order:stroke fill markers\"\n       id=\"path2\"\n       d=\"M 11.822678,36.901086 5.6603346,36.067987 4.54839,29.949809 l 5.475124,-2.948144 4.495757,4.296126 z\"\n       transform=\"translate(36.542823,13.613993)\" />\n    <path\n       style=\"opacity:0.728601;fill:#808000;fill-rule:evenodd;stroke:#0e0e0d;stroke-width:0;stroke-linecap:round;stroke-linejoin:bevel;paint-order:stroke fill markers\"\n       id=\"path3\"\n       d=\"m 16.121834,54.814233 -6.4738384,-4.703519 2.4727864,-7.610453 8.002104,0 2.472786,7.610453 z\"\n       transform=\"translate(41.916767,-2.8661037)\" />\n    <path\n       style=\"fill:#c87137;fill-rule:evenodd;stroke:#000000;stroke-width:2.365;stroke-dasharray:none;stroke-linecap:butt;stroke-linejoin:miter;fill-opacity:1;opacity:0.3984\"\n       id=\"path4\"\n       d=\"m 37.25935,27.944511 c 0.736472,0.484995 -0.290414,1.232029 -0.806093,1.224065 -1.397458,-0.02158 -1.9647,-1.689075 -1.642037,-2.836249 0.57717,-2.052026 3.022743,-2.781999 4.866407,-2.06001 2.705651,1.059548 3.618752,4.37278 2.477982,6.896564 -1.520467,3.363807 -5.728402,4.463509 -8.926721,2.895954 -4.024759,-1.972608 -5.312348,-7.086631 -3.313926,-10.956878 2.420356,-4.687389 8.446316,-6.163539 12.987035,-3.731899 5.35108,2.865605 7.016206,9.80691 4.149871,15.017193 -3.309299,6.015478 -11.168108,7.869858 -17.04735,4.567843 -6.680369,-3.75196 -8.724199,-12.529731 -4.985815,-19.077507 4.193902,-7.345615 13.891665,-9.579041 21.107664,-5.403787 8.011126,4.635322 10.434257,15.253834 5.821759,23.137821\"\n       transform=\"translate(8.4666671,6.879167)\" />\n  </g>\n</svg>",
+            "tokens": []
+        },
+        {
+            "id": "c-1798159324308",
+            "type": "circular_text",
+            "cx": 52.05,
+            "cy": 32.35,
+            "radius": 22.5,
+            "position": "top",
+            "align": "center",
+            "content": "{{organization}}",
+            "fontSize": 6,
+            "color": "#1e3a8a"
+        }
+    ],
+    "svg_file": "template.svg",
+    "preview_file": "preview.svg",
+    "updated_at": "2026-12-25T00:51:15+00:00"
+}

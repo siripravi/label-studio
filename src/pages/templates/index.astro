@@ -19,12 +19,12 @@ import TemplateCatalog from '../../components/TemplateCatalog.astro';
         <a class="navbar-brand fw-semibold" href="/templates">Label Studio</a>
         <div class="navbar-nav">
           <a class="nav-link active" href="/templates">Templates</a>
-          <a class="nav-link" href="/label-preview?templateId=1">Exporter</a>
+          <a class="nav-link" href="/label-preview">Exporter</a>
         </div>
       </div>
     </nav>
 
-    <main>
+    <main class="py-3">
       <TemplateCatalog
         indexUrl="/exports/templates/index.json"
         previewBasePath="/label-preview"

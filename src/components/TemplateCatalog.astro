@@ -1,10 +1,13 @@
 ---
 interface TemplateIndexItem {
   id: number;
+  name?: string;
   title?: string;
+  sides?: string;
+  dimensions?: { width_mm?: number; height_mm?: number } | null;
   type?: string;
   variant_name?: string | null;
-  default_layout_format?: 'horizontal' | 'vertical' | string;
+  default_layout_format?: "horizontal" | "vertical" | string;
   manifest_url?: string;
   svg_url?: string;
   preview_url?: string;
@@ -18,9 +21,9 @@ interface Props {
 }
 
 const {
-  indexUrl = '/exports/templates/index.json',
-  previewBasePath = '/label-preview',
-  exportBaseUrl = '/exports/templates',
+  indexUrl = "/exports/templates/index.json",
+  previewBasePath = "/label-preview",
+  exportBaseUrl = "/exports/templates",
 } = Astro.props;
 ---
 
@@ -35,7 +38,8 @@ const {
     <div>
       <h1 class="h3 mb-1">Label Templates</h1>
       <p class="text-muted small mb-0">
-        Select an exported template to open its live preview, themes, and batch PDF exporter.
+        Select an exported template to open its live preview, themes, and batch
+        PDF exporter.
       </p>
     </div>
 
@@ -68,53 +72,78 @@ const {
 </section>
 
 <script>
-  const roots = document.querySelectorAll('[data-template-catalog]');
+  /**
+   * @param {any} item
+   */
+  function getOrientation(item) {
+    if (item.default_layout_format) return item.default_layout_format;
+    const w = Number(item.dimensions?.width_mm);
+    const h = Number(item.dimensions?.height_mm);
+    if (Number.isFinite(w) && Number.isFinite(h) && h > w) return "vertical";
+    return "horizontal";
+  }
+
+  const roots = document.querySelectorAll("[data-template-catalog]");
 
   roots.forEach((root) => {
-    const indexUrl = root.getAttribute('data-index-url') || '/exports/templates/index.json';
-    const previewBase = (root.getAttribute('data-preview-base') || '/label-preview').replace(/\/+$/, '');
-    const exportBase = (root.getAttribute('data-export-base') || '/exports/templates').replace(/\/+$/, '');
+    const indexUrl =
+      root.getAttribute("data-index-url") || "/exports/templates/index.json";
+    const previewBase = (
+      root.getAttribute("data-preview-base") || "/label-preview"
+    ).replace(/\/+$/, "");
+    const exportBase = (
+      root.getAttribute("data-export-base") || "/exports/templates"
+    ).replace(/\/+$/, "");
 
-    const grid = root.querySelector('[data-catalog-grid]');
-    const errorBox = root.querySelector('[data-catalog-error]');
-    const searchInput = root.querySelector('[data-catalog-search]');
-    const orientationSelect = root.querySelector('[data-catalog-orientation]');
+    const grid = root.querySelector<HTMLElement>("[data-catalog-grid]");
+    const errorBox = root.querySelector<HTMLElement>("[data-catalog-error]");
+    const searchInput = root.querySelector<HTMLInputElement>(
+      "[data-catalog-search]",
+    );
+    const orientationSelect = root.querySelector<HTMLSelectElement>(
+      "[data-catalog-orientation]",
+    );
 
+    /** @type {Array<Record<string, any>>} */
     let templates = [];
 
+    /** @param {unknown} value */
     function escapeHtml(value) {
-      return String(value ?? '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;');
+      return String(value ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
     }
 
+    /** @param {Record<string, any>} item */
     function buildPreviewHref(item) {
-      const sep = previewBase.includes('?') ? '&' : '?';
+      const sep = previewBase.includes("?") ? "&" : "?";
       return `${previewBase}${sep}templateId=${encodeURIComponent(item.id)}`;
     }
-
-    function renderCards() {
+    function renderCards(): void {
       if (!grid) return;
 
-      const query = (searchInput?.value || '').trim().toLowerCase();
-      const orientation = orientationSelect?.value || 'all';
+      const query = (searchInput?.value || "").trim().toLowerCase();
+      const selectedOrientation = orientationSelect?.value || "all";
 
       const filtered = templates.filter((item) => {
+        const itemOrientation = getOrientation(item);
         const matchesOrientation =
-          orientation === 'all' || (item.default_layout_format || 'horizontal') === orientation;
+          selectedOrientation === "all" ||
+          itemOrientation === selectedOrientation;
         if (!matchesOrientation) return false;
 
         if (!query) return true;
         const haystack = [
           item.id,
+          item.name,
           item.title,
           item.type,
           item.variant_name,
         ]
           .filter(Boolean)
-          .join(' ')
+          .join(" ")
           .toLowerCase();
         return haystack.includes(query);
       });
@@ -129,14 +158,16 @@ const {
       grid.innerHTML = filtered
         .map((item) => {
           const previewSrc =
-            item.preview_url || item.svg_url || `${exportBase}/${item.id}/preview.svg`;
-          const sep = previewSrc.includes('?') ? '&' : '?';
+            item.preview_url ||
+            item.svg_url ||
+            `${exportBase}/${item.id}/preview.svg`;
+          const sep = previewSrc.includes("?") ? "&" : "?";
           const imgUrl = `${previewSrc}${sep}v=${cacheBust}`;
-          const title = item.title || `Template #${item.id}`;
-          const badge = item.default_layout_format || 'horizontal';
+          const title = item.name || item.title || `Template #${item.id}`;
+          const badge = getOrientation(item);
           const updated = item.updated_at
             ? new Date(item.updated_at).toLocaleString()
-            : 'Exported';
+            : "Exported";
 
           return `
             <div class="col-sm-6 col-lg-4">
@@ -158,14 +189,13 @@ const {
                     <span class="badge text-bg-secondary text-capitalize">${escapeHtml(badge)}</span>
                   </div>
                   <div class="small text-muted mb-3">
-                    ID #${escapeHtml(item.id)}${item.variant_name ? ` · ${escapeHtml(item.variant_name)}` : ''}
+                    ID #${escapeHtml(item.id)}${item.variant_name ? ` · ${escapeHtml(item.variant_name)}` : ""}
                   </div>
                   <div class="mt-auto d-flex align-items-center justify-content-between gap-2">
                     <span class="small text-muted">${escapeHtml(updated)}</span>
-                    <a
-                      href="${escapeHtml(buildPreviewHref(item))}"
-                      class="btn btn-sm btn-primary"
-                    >
+                      <a href="${escapeHtml(buildPreviewHref(item))}" data-astro-reload class="btn btn-sm btn-primary">
+                        Open Preview
+                      </a>
                       Open Preview
                     </a>
                   </div>
@@ -174,28 +204,29 @@ const {
             </div>
           `;
         })
-        .join('');
+        .join("");
     }
 
-    async function loadIndex() {
+    async function loadIndex(): Promise<void> {
       try {
-        const res = await fetch(indexUrl, { cache: 'no-store' });
+        const res = await fetch(indexUrl, { cache: "no-store" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         templates = Array.isArray(data) ? data : [];
-        errorBox?.classList.add('d-none');
+        errorBox?.classList.add("d-none");
         renderCards();
       } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
         if (errorBox) {
-          errorBox.textContent = `Unable to load template catalog (${err.message}).`;
-          errorBox.classList.remove('d-none');
+          errorBox.textContent = `Unable to load template catalog (${message}).`;
+          errorBox.classList.remove("d-none");
         }
-        if (grid) grid.innerHTML = '';
+        if (grid) grid.innerHTML = "";
       }
     }
 
-    searchInput?.addEventListener('input', renderCards);
-    orientationSelect?.addEventListener('change', renderCards);
+    searchInput?.addEventListener("input", renderCards);
+    orientationSelect?.addEventListener("change", renderCards);
     loadIndex();
   });
 </script>

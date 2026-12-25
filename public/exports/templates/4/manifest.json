@@ -1,0 +1,96 @@
+{
+    "id": 4,
+    "name": "Template Test Single Straight Text 001",
+    "sides": "one-sided",
+    "dimensions": {
+        "width_mm": 99.1,
+        "height_mm": 67.7
+    },
+    "tokens": [
+        "full_name"
+    ],
+    "token_config": {
+        "full_name": {
+            "scope": "batch",
+            "type": "text",
+            "label": "full name",
+            "default": ""
+        }
+    },
+    "themes": [
+        {
+            "id": "default",
+            "name": "Default Slate",
+            "globals": {
+                "primary": "#1e3a8a",
+                "secondary": "#2563eb",
+                "accent": "#0ea5e9",
+                "text_dark": "#0f172a",
+                "text_muted": "#64748b"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "teal",
+            "name": "Teal Campus",
+            "globals": {
+                "primary": "#0f766e",
+                "secondary": "#14b8a6",
+                "accent": "#0d9488",
+                "text_dark": "#0f172a",
+                "text_muted": "#475569"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "cobalt",
+            "name": "Cobalt Academic",
+            "globals": {
+                "primary": "#1e40af",
+                "secondary": "#3b82f6",
+                "accent": "#f59e0b",
+                "text_dark": "#111827",
+                "text_muted": "#64748b"
+            },
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        }
+    ],
+    "layer_count": 2,
+    "layers": [
+        {
+            "id": "l1",
+            "type": "text",
+            "x": 10,
+            "y": 24,
+            "content": "{{full_name}}",
+            "fontSize": 12,
+            "color": "#111827",
+            "align": "left"
+        },
+        {
+            "id": "t-1798158874846",
+            "type": "text",
+            "x": 10,
+            "y": 17.5,
+            "content": "Student Fullname",
+            "fontSize": 9,
+            "color": "#9e3395",
+            "align": "left"
+        }
+    ],
+    "svg_file": "template.svg",
+    "preview_file": "preview.svg",
+    "updated_at": "2026-12-25T00:35:52+00:00"
+}

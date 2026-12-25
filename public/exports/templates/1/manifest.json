@@ -1,233 +1,157 @@
 {
     "id": 1,
-    "title": "Student Label Template Edit test",
-    "type": "design_template",
-    "variant_name": null,
-    "default_layout_format": "horizontal",
+    "name": "Template Test  001",
+    "sides": "one-sided",
     "dimensions": {
-        "horizontal": {
-            "x": 0,
-            "y": 0,
-            "width": 99.1,
-            "height": 67.7
-        },
-        "vertical": {
-            "x": 0,
-            "y": 0,
-            "width": 67.7,
-            "height": 99.1
-        }
+        "width_mm": 99.1,
+        "height_mm": 67.7
     },
-    "token_defaults": {
-        "_layout_id": {
-            "default": 1,
-            "label": "Layout ID",
-            "input_scope": "template",
-            "type": "integer",
-            "required": false
-        },
-        "school_name": {
-            "default": "Springfield High School",
-            "label": "School Name",
-            "input_scope": "batch",
-            "type": "text",
-            "required": false
-        },
+    "tokens": [
+        "globals.primary",
+        "globals.secondary",
+        "student_photo",
+        "student_name",
+        "class_grade",
+        "blood_group"
+    ],
+    "token_config": {
         "globals.primary": {
-            "default": "#0f766e",
-            "label": "globals.primary",
-            "input_scope": "system",
-            "type": "text",
-            "required": false
+            "scope": "system",
+            "type": "color",
+            "label": "globals primary",
+            "default": ""
         },
-        "typography.font_family_base": {
-            "default": "helvetica",
-            "label": "typography.font_family_base",
-            "input_scope": "system",
-            "type": "text",
-            "required": false
-        },
-        "student_name": {
-            "default": "John Doe",
-            "label": "Student Name",
-            "input_scope": "batch",
-            "type": "text",
-            "required": false
+        "globals.secondary": {
+            "scope": "system",
+            "type": "color",
+            "label": "globals secondary",
+            "default": ""
         },
         "student_photo": {
-            "default": "/uploads/defaults/student_placeholder.jpg",
-            "label": "Student Photo URL",
-            "input_scope": "batch",
+            "scope": "row",
             "type": "image",
-            "required": false
+            "label": "student photo",
+            "default": ""
+        },
+        "student_name": {
+            "scope": "row",
+            "type": "text",
+            "label": "student name",
+            "default": ""
         },
         "class_grade": {
-            "default": "Grade 10-A",
-            "label": "Class / Grade",
-            "input_scope": "batch",
+            "scope": "row",
             "type": "text",
-            "required": false
+            "label": "class grade",
+            "default": ""
         },
-        "theme.font_size_small": {
-            "default": "2.8",
-            "label": "theme.font_size_small",
-            "input_scope": "system",
+        "blood_group": {
+            "scope": "row",
             "type": "text",
-            "required": false
-        },
-        "theme.font_size_medium": {
-            "default": "3.8",
-            "label": "theme.font_size_medium",
-            "input_scope": "system",
-            "type": "text",
-            "required": false
+            "label": "blood group",
+            "default": ""
         }
     },
-    "svg_defs": [],
-    "layers": [
+    "themes": [
         {
-            "id": 126,
-            "layer_key": "front_layer_0",
-            "label": "Label Student Info",
-            "side": "front",
-            "root_svg": "",
-            "sort_order": 0,
-            "z_index": 0,
-            "is_visible": true,
-            "blueprint_id": 77,
-            "layout_override_id": null,
-            "token_overrides": {
-                "side": "front"
+            "id": "default",
+            "name": "Default Slate",
+            "globals": {
+                "primary": "#1e3a8a",
+                "secondary": "#2563eb",
+                "accent": "#0ea5e9",
+                "text_dark": "#0f172a",
+                "text_muted": "#64748b"
             },
-            "element_overrides": {
-                "offset_x": 0,
-                "offset_y": 0,
-                "scale": 1
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "teal",
+            "name": "Teal Campus",
+            "globals": {
+                "primary": "#0f766e",
+                "secondary": "#14b8a6",
+                "accent": "#0d9488",
+                "text_dark": "#0f172a",
+                "text_muted": "#475569"
             },
-            "clip_overrides": [],
-            "layer_transform": {
-                "x": 0,
-                "y": 0,
-                "scale": 1
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
+        },
+        {
+            "id": "cobalt",
+            "name": "Cobalt Academic",
+            "globals": {
+                "primary": "#1e40af",
+                "secondary": "#3b82f6",
+                "accent": "#f59e0b",
+                "text_dark": "#111827",
+                "text_muted": "#64748b"
             },
-            "elements": [
-                {
-                    "id": "el_label-header-rect-bg_1797661690073_1",
-                    "type": "raw_svg",
-                    "name": "Label Header Rect BG",
-                    "x": 0,
-                    "y": 0,
-                    "width": 99.1,
-                    "height": 11.5,
-                    "region": "header",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><g><rect x=\"0\" y=\"0\" width=\"99.1\" height=\"11.5\" rx=\"3.5\" fill=\"{{globals.primary}}\"/><text x=\"49.55\" y=\"6.8\" text-anchor=\"middle\" font-family=\"{{typography.font_family_base}}\" font-size=\"4.8\" font-weight=\"bold\" fill=\"#ffffff\">{{school_name}}</text></g></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 21,
-                    "is_decoration": false,
-                    "alignment_mode": "",
-                    "_region_key": "header",
-                    "_clip_shape": "none",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "",
-                    "_region_x": 0,
-                    "_region_y": 0,
-                    "_region_w": 99.1,
-                    "_region_h": 11.5
-                },
-                {
-                    "id": "el_student_name_1797662207540_2",
-                    "type": "raw_svg",
-                    "name": "Student Name",
-                    "x": 40,
-                    "y": 14.5,
-                    "width": 54.5,
-                    "height": 15,
-                    "region": "right",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><g><text x=\"0\" y=\"5.5\" text-anchor=\"start\" font-family=\"{{typography.font_family_base}}\" font-size=\"{{theme.font_size_medium}}\" font-weight=\"bold\" fill=\"{{globals.text_muted}}\">STUDENT NAME</text><text x=\"0\" y=\"14.5\" text-anchor=\"start\" font-family=\"{{globals.font_family_heading}}\" font-size=\"{{theme.font_size_medium}}\" font-weight=\"bold\" fill=\"{{globals.text_dark}}\">{{student_name}}</text><line x1=\"0\" y1=\"18.5\" x2=\"100\" y2=\"18.5\" stroke=\"#cbd5e1\" stroke-width=\"0.7\" stroke-dasharray=\"2.2,1.5\"/></g></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 15,
-                    "is_decoration": false,
-                    "alignment_mode": "",
-                    "_region_key": "right",
-                    "_clip_shape": "none",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "",
-                    "_region_x": 40,
-                    "_region_y": 14.5,
-                    "_region_w": 54.5,
-                    "_region_h": 32
-                },
-                {
-                    "id": "el_student_classs_grade_1797662383718_3",
-                    "type": "raw_svg",
-                    "name": "Student Class Grade",
-                    "x": 40,
-                    "y": 31.5,
-                    "width": 54.5,
-                    "height": 15,
-                    "region": "right",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><text x=\"0\" y=\"5.5\" text-anchor=\"start\" font-family=\"{{globals.font_family_base}}\" font-size=\"{{theme.font_size_medium}}\" font-weight=\"bold\" fill=\"{{globals.text_muted}}\">CLASS / SUBJECT</text><text x=\"0\" y=\"14.5\" text-anchor=\"start\" font-family=\"[typography.font_family_base]\" font-size=\"{{theme.font_size_medium}}\" font-weight=\"bold\" fill=\"{{globals.text_primary}}\">{{class_grade}}</text><line x1=\"0\" y1=\"18.5\" x2=\"100\" y2=\"18.5\" stroke=\"#cbd5e1\" stroke-width=\"0.7\" stroke-dasharray=\"2.2,1.5\"/></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 16,
-                    "is_decoration": false,
-                    "alignment_mode": "",
-                    "_region_key": "right",
-                    "_clip_shape": "none",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "",
-                    "_region_x": 40,
-                    "_region_y": 14.5,
-                    "_region_w": 54.5,
-                    "_region_h": 32
-                },
-                {
-                    "id": "el_student-photo-plain_1797666780186_4",
-                    "type": "raw_svg",
-                    "name": "Student Photo Plain",
-                    "x": 4,
-                    "y": 14.5,
-                    "width": 22.5,
-                    "height": 22.5,
-                    "region": "left",
-                    "theme_role": "",
-                    "theme_color": "",
-                    "font_family": "helvetica",
-                    "fontSize": 4,
-                    "fill": "#000000",
-                    "svg_content": "<g><image href=\"{{student_photo}}\" xlink:href=\"{{student_photo}}\" x=\"0\" y=\"0\" width=\"22.5\" height=\"22.5\"/></g>",
-                    "apply_to_region": false,
-                    "block_type_id": 11,
-                    "is_decoration": false,
-                    "alignment_mode": "",
-                    "_region_key": "left",
-                    "_clip_shape": "none",
-                    "_clip_enabled": true,
-                    "_clip_path_id": "",
-                    "_region_x": 4,
-                    "_region_y": 14.5,
-                    "_region_w": 22.5,
-                    "_region_h": 22.5
-                }
-            ]
+            "typography": {
+                "font_family_base": "helvetica",
+                "font_family_heading": "helvetica",
+                "font_family_accent": "courier"
+            }
         }
     ],
-    "elements": [],
+    "layer_count": 3,
+    "layers": [
+        {
+            "id": "svg-1798003854784",
+            "type": "svg",
+            "name": "template",
+            "x": 0,
+            "y": 0,
+            "width": 85.6,
+            "height": 53.98,
+            "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 85.6 54\" width=\"85.6mm\" height=\"54mm\"><defs><linearGradient id=\"t3_front_l0_book_label_header_grad_t3_front_l0\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"{{globals.primary}}\"/><stop offset=\"100%\" stop-color=\"{{globals.secondary}}\"/></linearGradient><clipPath id=\"t3_front_lay_3_clip_right\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"66\" cy=\"32\" r=\"16\" /></clipPath></defs><g data-layer=\"front_layer_0\" transform=\"translate(0, 0) scale(1)\"><g clip-path=\"url(#lay_3_clip_right)\"><g transform=\"translate(46, 16)\"><g><image href=\"{{student_photo}}\" xlink:href=\"{{student_photo}}\" x=\"0\" y=\"0\" width=\"32\" height=\"32\" preserveAspectRatio=\"xMidYMid slice\"/></g></g></g><g transform=\"translate(4, 12)\"><g><g><g transform=\"translate(4, 12)\"><text x=\"0\" y=\"3.5\" font-family=\"helvetica\" font-size=\"3.2\" font-weight=\"bold\" fill=\"#333\">{{student_name}}</text><text x=\"0\" y=\"9.5\" font-family=\"helvetica\" font-size=\"4.2\" fill=\"#666\">Blood Group: {{class_grade}}</text><text x=\"0\" y=\"15.5\" font-family=\"helvetica\" font-size=\"4.2\" fill=\"#666\">{{blood_group}}</text></g></g></g></g></g></svg>",
+            "tokens": [
+                "globals.primary",
+                "globals.secondary",
+                "student_photo",
+                "student_name",
+                "class_grade",
+                "blood_group"
+            ]
+        },
+        {
+            "id": "svg-1797999462623",
+            "type": "svg",
+            "name": "template",
+            "x": 0,
+            "y": 0,
+            "width": 85.6,
+            "height": 53.98,
+            "svgContent": "<svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" viewBox=\"0 0 85.6 54\" width=\"85.6mm\" height=\"54mm\"><defs><linearGradient id=\"t3_front_l0_book_label_header_grad_t3_front_l0\" x1=\"0%\" y1=\"0%\" x2=\"100%\" y2=\"0%\"><stop offset=\"0%\" stop-color=\"{{globals.primary}}\"/><stop offset=\"100%\" stop-color=\"{{globals.secondary}}\"/></linearGradient><clipPath id=\"t3_front_lay_3_clip_right\" clipPathUnits=\"userSpaceOnUse\"><circle cx=\"66\" cy=\"32\" r=\"16\" /></clipPath></defs><g data-layer=\"front_layer_0\" transform=\"translate(0, 0) scale(1)\"><g clip-path=\"url(#lay_3_clip_right)\"><g transform=\"translate(46, 16)\"><g><image href=\"{{student_photo}}\" xlink:href=\"{{student_photo}}\" x=\"0\" y=\"0\" width=\"32\" height=\"32\" preserveAspectRatio=\"xMidYMid slice\"/></g></g></g><g transform=\"translate(4, 12)\"><g><g><g transform=\"translate(4, 12)\"><text x=\"0\" y=\"3.5\" font-family=\"helvetica\" font-size=\"3.2\" font-weight=\"bold\" fill=\"#333\">{{student_name}}</text><text x=\"0\" y=\"9.5\" font-family=\"helvetica\" font-size=\"4.2\" fill=\"#666\">Blood Group: {{class_grade}}</text><text x=\"0\" y=\"15.5\" font-family=\"helvetica\" font-size=\"4.2\" fill=\"#666\">{{blood_group}}</text></g></g></g></g></g></svg>",
+            "tokens": [
+                "globals.primary",
+                "globals.secondary",
+                "student_photo",
+                "student_name",
+                "class_grade",
+                "blood_group"
+            ]
+        },
+        {
+            "id": "l1",
+            "type": "text",
+            "x": 4,
+            "y": 39.5,
+            "content": "{{blood_group}}",
+            "fontSize": 12,
+            "color": "#111827",
+            "align": "left"
+        }
+    ],
     "svg_file": "template.svg",
     "preview_file": "preview.svg",
-    "updated_at": "2026-12-19T16:10:01+00:00"
+    "updated_at": "2026-12-25T00:28:55+00:00"
 }
